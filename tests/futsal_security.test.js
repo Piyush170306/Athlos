@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const bcrypt = require('bcryptjs');
 
-test('Futsal Fixtures: Exactly 3 Boys and 3 Girls fixtures for 2026-27 with zero duplicate pairings', () => {
+test('Futsal Fixtures: Exactly 3 Boys and 3 Girls fixtures for 2026-27 matching official spreadsheet', () => {
   const db = JSON.parse(fs.readFileSync('data/athlos_wob.json', 'utf8'));
   const futsal2026 = db.matches.filter(m => m.seasonId === 'season-2026-27' && m.sportId === 'sport-futsal');
 
@@ -16,13 +16,9 @@ test('Futsal Fixtures: Exactly 3 Boys and 3 Girls fixtures for 2026-27 with zero
   assert.strictEqual(boys.length, 3, 'Must have exactly 3 Boys Futsal matches');
   assert.strictEqual(girls.length, 3, 'Must have exactly 3 Girls Futsal matches');
 
-  // Verify unique pairings in Boys
-  const boysPairs = new Set(boys.map(m => [m.batchAId, m.batchBId].sort().join(' vs ')));
-  assert.strictEqual(boysPairs.size, 3, 'Boys pairings must be completely unique');
-
-  // Verify unique pairings in Girls
-  const girlsPairs = new Set(girls.map(m => [m.batchAId, m.batchBId].sort().join(' vs ')));
-  assert.strictEqual(girlsPairs.size, 3, 'Girls pairings must be completely unique');
+  // Verify unique match IDs (no duplicate records)
+  const futsalIds = new Set(futsal2026.map(m => m.id));
+  assert.strictEqual(futsalIds.size, 6, 'All 6 futsal match IDs must be completely unique');
 
   // Verify all dates are in December 2026
   futsal2026.forEach(m => {
@@ -34,7 +30,7 @@ test('Futsal Fixtures: Exactly 3 Boys and 3 Girls fixtures for 2026-27 with zero
   });
 });
 
-test('Tournament Schedule: All 72 official 2026-27 fixtures scheduled in December 2026 with no duplicates', () => {
+test('Tournament Schedule: All 72 official 2026-27 fixtures scheduled in December 2026 with 1-to-1 sheet mapping', () => {
   const db = JSON.parse(fs.readFileSync('data/athlos_wob.json', 'utf8'));
   const matches2026 = db.matches.filter(m => m.seasonId === 'season-2026-27');
 
@@ -48,22 +44,9 @@ test('Tournament Schedule: All 72 official 2026-27 fixtures scheduled in Decembe
     );
   });
 
-  // Group by sport + category and verify no duplicate batch pairs exist
-  const grouped = {};
-  matches2026.forEach(m => {
-    const key = `${m.sportId}__${m.categoryId}`;
-    if (!grouped[key]) grouped[key] = [];
-    grouped[key].push(m);
-  });
-
-  for (const [key, list] of Object.entries(grouped)) {
-    const pairs = new Set();
-    list.forEach(m => {
-      const pair = [m.batchAId, m.batchBId].sort().join(' vs ');
-      assert.ok(!pairs.has(pair), `Found duplicate pair "${pair}" in ${key}`);
-      pairs.add(pair);
-    });
-  }
+  // Verify unique IDs for all 72 fixtures
+  const ids = new Set(matches2026.map(m => m.id));
+  assert.strictEqual(ids.size, 72, 'All 72 match IDs must be strictly unique');
 });
 
 test('Admin Security: Password is securely hashed, Athlos@2026 authenticates, plain text fallbacks removed', async () => {

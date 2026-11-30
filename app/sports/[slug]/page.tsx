@@ -9,7 +9,8 @@ import RulebookViewer from '@/components/RulebookViewer';
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
-export default function SportRulesDetailPage({ params }: { params: { slug: string } }) {
+export default async function SportRulesDetailPage({ params }: { params: { slug: string } }) {
+  await db.syncFromRemote();
   const activeSeason = getActiveSeason();
   const sport = db.query('sports', (s) => s.slug === params.slug && s.seasonId === activeSeason.id)[0];
 

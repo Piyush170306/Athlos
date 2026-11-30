@@ -7,7 +7,8 @@ import { db } from '@/lib/db';
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
-export default function SportsRulesPage() {
+export default async function SportsRulesPage() {
+  await db.syncFromRemote();
   const activeSeason = getActiveSeason();
   const sports = db.query('sports', (s) => s.seasonId === activeSeason.id && s.enabled);
   const categories = db.query('categories', (c) => c.seasonId === activeSeason.id && c.enabled);

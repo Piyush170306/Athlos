@@ -2,12 +2,14 @@ import React from 'react';
 import Link from 'next/link';
 import { BarChart2, Flame, CheckCircle, Clock, ShieldAlert } from 'lucide-react';
 import { getActiveSeason, getPublicPolls } from '@/lib/db/public';
+import { db } from '@/lib/db';
 import PollVoteButton from '@/components/PollVoteButton';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
-export default function PollsPage() {
+export default async function PollsPage() {
+  await db.syncFromRemote();
   const activeSeason = getActiveSeason();
   const allPolls = getPublicPolls(activeSeason.id);
   const openPolls = allPolls.filter((p) => p.status === 'OPEN' && (!p.match || p.match.status === 'UPCOMING'));

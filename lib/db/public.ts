@@ -58,7 +58,7 @@ export function getOfficialLeaderboard(seasonId: string): LeaderboardEntry[] {
 }
 
 export function getPublicMatches(seasonId: string, options?: { sportId?: string; status?: string; batchId?: string }) {
-  const allMatches = db.query('matches', (m) => m.seasonId === seasonId);
+  const allMatches = db.query('matches', (m) => m.seasonId === seasonId && !m.isFlagged);
   const sports = db.getTable('sports');
   const batches = db.getTable('batches');
   const categories = db.getTable('categories');
@@ -140,7 +140,13 @@ export function getPublicPolls(seasonId: string, options?: { todayOnly?: boolean
       }
     }
 
-    const batchOptions = poll.eligibleBatches.map((batchId) => {
+    // Single Source of Truth: derive contenders directly from authoritative match
+    const bA = match && match.batchAId ? batches.find((b) => b.id === match.batchAId) : null;
+    const bB = match && match.batchBId ? batches.find((b) => b.id === match.batchBId) : null;
+    const authoritativeBatches = bA && bB ? [bA.id, bB.id] : (poll.eligibleBatches || []);
+    const authoritativeTitle = sport && bA && bB ? `${sport.name} Prediction: ${bA.code} vs ${bB.code}` : poll.title;
+
+    const batchOptions = authoritativeBatches.map((batchId) => {
       const batch = batches.find((b) => b.id === batchId);
       const voteCount = pollVotes.filter((v) => v.batchId === batchId).length;
       const percentage = totalVotes > 0 ? Math.round((voteCount / totalVotes) * 100) : 0;
@@ -154,6 +160,8 @@ export function getPublicPolls(seasonId: string, options?: { todayOnly?: boolean
 
     return {
       ...poll,
+      title: authoritativeTitle,
+      eligibleBatches: authoritativeBatches,
       closesAt: effectiveClosesAt,
       closingDisplay: effectiveClosingDisplay,
       status: (isClosed ? 'CLOSED' : 'OPEN') as 'OPEN' | 'CLOSED',

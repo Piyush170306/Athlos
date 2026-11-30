@@ -194,17 +194,11 @@ export async function syncGoogleSheet(
       const targetId = `match-${activeSeason.id}-${row.rowNumber}`;
       const targetRowKey = `row-${row.rowNumber}-${row.sportName}-${row.contendersRaw}`.toLowerCase().replace(/\s+/g, '-');
 
-      // Find existing match by ID, sourceRowKey, or sport+category+batches
-      let existing = existingMatches.find((m) => {
-        if (m.id === targetId) return true;
-        if (m.sourceRowKey && m.sourceRowKey === targetRowKey) return true;
-        const sameSport = m.sportId === sportId;
-        const sameCat = m.categoryId === categoryId;
-        const sameBatches =
-          (m.batchAId === bAId && m.batchBId === bBId) ||
-          (m.batchAId === bBId && m.batchBId === bAId);
-        return sameSport && sameCat && sameBatches;
-      });
+      // Canonical match identity: anchored deterministically by row number ID or exact sourceRowKey
+      let existing = existingMatches.find((m) => m.id === targetId);
+      if (!existing) {
+        existing = existingMatches.find((m) => m.sourceRowKey === targetRowKey);
+      }
 
       const winnerBatchId = row.winnerCode && batchIdMap[row.winnerCode] ? batchIdMap[row.winnerCode] : undefined;
 
@@ -223,6 +217,7 @@ export async function syncGoogleSheet(
           rawScore: row.rawScore,
           winnerBatchId,
           sourceRowKey: targetRowKey,
+          isFlagged: false,
           createdAt: now,
           updatedAt: now,
         };
@@ -232,21 +227,45 @@ export async function syncGoogleSheet(
       } else {
         processedMatchIds.add(existing.id);
 
-        // Check for field changes
+        // Check for ANY field changes across category, sport, batches, schedule, scores, or status
+        const sportChanged = existing.sportId !== sportId;
+        const catChanged = existing.categoryId !== categoryId;
+        const batchAChanged = existing.batchAId !== bAId;
+        const batchBChanged = existing.batchBId !== bBId;
         const dateChanged = Boolean(row.dateStr && row.dateStr !== existing.scheduledDate);
         const slotChanged = Boolean(row.timeSlot && row.timeSlot !== existing.timeSlot);
         const scoreChanged = (row.rawScore || '') !== (existing.rawScore || '');
         const winnerChanged = (winnerBatchId || '') !== (existing.winnerBatchId || '');
         const statusChanged = row.status !== existing.status;
+        const rowKeyChanged = existing.sourceRowKey !== targetRowKey;
+        const wasFlagged = Boolean(existing.isFlagged);
 
-        if (dateChanged || slotChanged || scoreChanged || winnerChanged || statusChanged) {
+        if (
+          sportChanged ||
+          catChanged ||
+          batchAChanged ||
+          batchBChanged ||
+          dateChanged ||
+          slotChanged ||
+          scoreChanged ||
+          winnerChanged ||
+          statusChanged ||
+          rowKeyChanged ||
+          wasFlagged
+        ) {
           db.update('matches', existing.id, {
+            sportId,
+            categoryId,
+            batchAId: bAId,
+            batchBId: bBId,
             scheduledDate: row.dateStr || existing.scheduledDate,
             timeSlot: row.timeSlot || existing.timeSlot,
             rawScore: row.rawScore || undefined,
             winnerBatchId: winnerBatchId || undefined,
             status: row.status,
             sourceRowKey: targetRowKey,
+            isFlagged: false,
+            discrepancyNote: undefined,
             updatedAt: now,
           });
           updatedCount++;
@@ -593,6 +612,8 @@ function syncTournamentEntities(
 
       const updates: Partial<Poll> = {
         title: `${sportName} Prediction: ${bA.code} vs ${bB.code}`,
+        description: `Predict the winner for ${sportName} (${catName}) between ${bA.code} and ${bB.code} scheduled for ${match.scheduledDate} (${match.timeSlot}).`,
+        eligibleBatches: [bA.id, bB.id],
         sport: sportName,
         category: catName,
         matchDate: match.scheduledDate,

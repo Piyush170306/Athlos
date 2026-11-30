@@ -2,11 +2,13 @@ import React from 'react';
 import Link from 'next/link';
 import { History, Trophy, Award, Lock, ShieldCheck, ChevronRight } from 'lucide-react';
 import { getArchivedSeasonsSummary } from '@/lib/db/public';
+import { db } from '@/lib/db';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
-export default function HistoryPage() {
+export default async function HistoryPage() {
+  await db.syncFromRemote();
   const archives = getArchivedSeasonsSummary();
 
   return (

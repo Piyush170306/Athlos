@@ -3666,7 +3666,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-3-basketball-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.751Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-4",
@@ -3680,7 +3681,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-4-basketball-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.751Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-5",
@@ -3694,21 +3696,23 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-5-basketball-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.751Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-6",
       "seasonId": "season-2026-27",
       "sportId": "sport-basketball",
       "categoryId": "cat-girls",
-      "batchAId": "batch-ipm06",
+      "batchAId": "batch-ipm07",
       "batchBId": "batch-ipm08",
       "scheduledDate": "2026-12-01",
       "timeSlot": "Evening",
       "status": "UPCOMING",
-      "sourceRowKey": "row-6-basketball-ipm06-vs-ipm08",
+      "sourceRowKey": "row-6-basketball-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.751Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-7",
@@ -3722,21 +3726,23 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-7-basketball-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.751Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-8",
       "seasonId": "season-2026-27",
       "sportId": "sport-basketball",
       "categoryId": "cat-girls",
-      "batchAId": "batch-ipm07",
+      "batchAId": "batch-ipm06",
       "batchBId": "batch-ipm08",
       "scheduledDate": "2026-12-05",
       "timeSlot": "Evening",
       "status": "UPCOMING",
-      "sourceRowKey": "row-8-basketball-ipm07-vs-ipm08",
+      "sourceRowKey": "row-8-basketball-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.751Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-9",
@@ -3750,7 +3756,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-9-futsal-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.751Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-10",
@@ -3764,7 +3771,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-10-futsal-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.751Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-11",
@@ -3778,21 +3786,23 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-11-futsal-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.751Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-12",
       "seasonId": "season-2026-27",
       "sportId": "sport-futsal",
       "categoryId": "cat-girls",
-      "batchAId": "batch-ipm06",
-      "batchBId": "batch-ipm07",
+      "batchAId": "batch-ipm07",
+      "batchBId": "batch-ipm08",
       "scheduledDate": "2026-12-02",
       "timeSlot": "Morning",
       "status": "UPCOMING",
-      "sourceRowKey": "row-12-futsal-ipm06-vs-ipm07",
+      "sourceRowKey": "row-12-futsal-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-13",
@@ -3806,21 +3816,23 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-13-futsal-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-14",
       "seasonId": "season-2026-27",
       "sportId": "sport-futsal",
       "categoryId": "cat-girls",
-      "batchAId": "batch-ipm07",
+      "batchAId": "batch-ipm06",
       "batchBId": "batch-ipm08",
       "scheduledDate": "2026-12-04",
       "timeSlot": "Morning",
       "status": "UPCOMING",
-      "sourceRowKey": "row-14-futsal-ipm07-vs-ipm08",
+      "sourceRowKey": "row-14-futsal-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-15",
@@ -3834,7 +3846,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-15-dodgeball-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-16",
@@ -3848,7 +3861,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-16-dodgeball-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-17",
@@ -3862,7 +3876,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-17-dodgeball-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-18",
@@ -3872,11 +3887,12 @@
       "batchAId": "batch-ipm07",
       "batchBId": "batch-ipm08",
       "scheduledDate": "2026-12-06",
-      "timeSlot": "Evening",
+      "timeSlot": "Afternoon",
       "status": "UPCOMING",
       "sourceRowKey": "row-18-throwball-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-19",
@@ -3886,11 +3902,12 @@
       "batchAId": "batch-ipm06",
       "batchBId": "batch-ipm07",
       "scheduledDate": "2026-12-06",
-      "timeSlot": "Evening",
+      "timeSlot": "Afternoon",
       "status": "UPCOMING",
       "sourceRowKey": "row-19-throwball-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-20",
@@ -3900,11 +3917,12 @@
       "batchAId": "batch-ipm06",
       "batchBId": "batch-ipm08",
       "scheduledDate": "2026-12-06",
-      "timeSlot": "Evening",
+      "timeSlot": "Afternoon",
       "status": "UPCOMING",
       "sourceRowKey": "row-20-throwball-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-21",
@@ -3918,7 +3936,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-21-kho-kho-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-22",
@@ -3932,7 +3951,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-22-kho-kho-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-23",
@@ -3946,7 +3966,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-23-kho-kho-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-24",
@@ -3960,7 +3981,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-24-kho-kho-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-25",
@@ -3974,7 +3996,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-25-kho-kho-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-26",
@@ -3988,7 +4011,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-26-kho-kho-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-27",
@@ -4002,7 +4026,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-27-badminton-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-28",
@@ -4016,7 +4041,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-28-badminton-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-29",
@@ -4030,7 +4056,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-29-badminton-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-30",
@@ -4038,41 +4065,44 @@
       "sportId": "sport-badminton",
       "categoryId": "cat-girls",
       "batchAId": "batch-ipm06",
-      "batchBId": "batch-ipm08",
+      "batchBId": "batch-ipm07",
       "scheduledDate": "2026-12-08",
       "timeSlot": "Morning",
       "status": "UPCOMING",
-      "sourceRowKey": "row-30-badminton-ipm06-vs-ipm08",
+      "sourceRowKey": "row-30-badminton-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-31",
       "seasonId": "season-2026-27",
       "sportId": "sport-badminton",
       "categoryId": "cat-girls",
-      "batchAId": "batch-ipm07",
+      "batchAId": "batch-ipm06",
       "batchBId": "batch-ipm08",
-      "scheduledDate": "2026-12-08",
+      "scheduledDate": "2026-12-14",
       "timeSlot": "Morning",
       "status": "UPCOMING",
-      "sourceRowKey": "row-31-badminton-ipm07-vs-ipm08",
+      "sourceRowKey": "row-31-badminton-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-32",
       "seasonId": "season-2026-27",
       "sportId": "sport-badminton",
       "categoryId": "cat-girls",
-      "batchAId": "batch-ipm06",
-      "batchBId": "batch-ipm07",
-      "scheduledDate": "2026-12-09",
+      "batchAId": "batch-ipm07",
+      "batchBId": "batch-ipm08",
+      "scheduledDate": "2026-12-14",
       "timeSlot": "Morning",
       "status": "UPCOMING",
-      "sourceRowKey": "row-32-badminton-ipm06-vs-ipm07",
+      "sourceRowKey": "row-32-badminton-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-33",
@@ -4086,7 +4116,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-33-tug-of-war-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-34",
@@ -4100,7 +4131,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-34-tug-of-war-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-35",
@@ -4114,7 +4146,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-35-tug-of-war-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-36",
@@ -4128,7 +4161,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-36-tug-of-war-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-37",
@@ -4142,7 +4176,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-37-tug-of-war-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-38",
@@ -4156,7 +4191,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-38-tug-of-war-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.752Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-39",
@@ -4170,7 +4206,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-39-chess-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-40",
@@ -4184,7 +4221,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-40-chess-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-41",
@@ -4198,7 +4236,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-41-chess-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-42",
@@ -4212,7 +4251,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-42-chess-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-43",
@@ -4226,7 +4266,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-43-chess-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-44",
@@ -4240,7 +4281,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-44-chess-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-45",
@@ -4254,7 +4296,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-45-carrom-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-46",
@@ -4268,7 +4311,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-46-carrom-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-47",
@@ -4282,7 +4326,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-47-carrom-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-48",
@@ -4296,7 +4341,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-48-carrom-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-49",
@@ -4310,7 +4356,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-49-carrom-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-50",
@@ -4324,7 +4371,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-50-carrom-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-51",
@@ -4338,7 +4386,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-51-table-tennis-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-52",
@@ -4352,7 +4401,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-52-table-tennis-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-53",
@@ -4366,7 +4416,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-53-table-tennis-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-54",
@@ -4380,7 +4431,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-54-table-tennis-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-55",
@@ -4394,7 +4446,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-55-table-tennis-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-56",
@@ -4408,7 +4461,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-56-table-tennis-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-57",
@@ -4422,7 +4476,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-57-tennis-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-58",
@@ -4436,7 +4491,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-58-tennis-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.753Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-59",
@@ -4450,7 +4506,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-59-tennis-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-60",
@@ -4464,7 +4521,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-60-tennis-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-61",
@@ -4478,7 +4536,8 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-61-tennis-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-62",
@@ -4492,164 +4551,131 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-62-tennis-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-63",
       "seasonId": "season-2026-27",
-      "sportId": "sport-volleyball",
+      "sportId": "sport-cricket",
       "categoryId": "cat-boys",
-      "batchAId": "batch-ipm07",
+      "batchAId": "batch-ipm06",
       "batchBId": "batch-ipm08",
-      "scheduledDate": "2026-12-10",
-      "timeSlot": "Evening",
+      "scheduledDate": "2026-12-13",
+      "timeSlot": "Morning",
       "status": "UPCOMING",
-      "sourceRowKey": "row-63-volleyball-ipm07-vs-ipm08",
+      "sourceRowKey": "row-63-cricket-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-64",
       "seasonId": "season-2026-27",
-      "sportId": "sport-volleyball",
+      "sportId": "sport-cricket",
       "categoryId": "cat-boys",
-      "batchAId": "batch-ipm06",
-      "batchBId": "batch-ipm07",
-      "scheduledDate": "2026-12-10",
-      "timeSlot": "Evening",
+      "batchAId": "batch-ipm07",
+      "batchBId": "batch-ipm08",
+      "scheduledDate": "2026-12-13",
+      "timeSlot": "Morning",
       "status": "UPCOMING",
-      "sourceRowKey": "row-64-volleyball-ipm06-vs-ipm07",
+      "sourceRowKey": "row-64-cricket-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-65",
       "seasonId": "season-2026-27",
-      "sportId": "sport-volleyball",
+      "sportId": "sport-cricket",
       "categoryId": "cat-boys",
       "batchAId": "batch-ipm06",
-      "batchBId": "batch-ipm08",
-      "scheduledDate": "2026-12-10",
-      "timeSlot": "Evening",
+      "batchBId": "batch-ipm07",
+      "scheduledDate": "2026-12-13",
+      "timeSlot": "Morning",
       "status": "UPCOMING",
-      "sourceRowKey": "row-65-volleyball-ipm06-vs-ipm08",
+      "sourceRowKey": "row-65-cricket-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-66",
       "seasonId": "season-2026-27",
-      "sportId": "sport-cricket",
-      "categoryId": "cat-boys",
-      "batchAId": "batch-ipm06",
+      "sportId": "sport-box-cricket",
+      "categoryId": "cat-girls",
+      "batchAId": "batch-ipm07",
       "batchBId": "batch-ipm08",
       "scheduledDate": "2026-12-13",
-      "timeSlot": "Morning",
+      "timeSlot": "Afternoon",
       "status": "UPCOMING",
-      "sourceRowKey": "row-66-cricket-ipm06-vs-ipm08",
+      "sourceRowKey": "row-66-box-cricket-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-67",
       "seasonId": "season-2026-27",
-      "sportId": "sport-cricket",
-      "categoryId": "cat-boys",
-      "batchAId": "batch-ipm07",
+      "sportId": "sport-box-cricket",
+      "categoryId": "cat-girls",
+      "batchAId": "batch-ipm06",
       "batchBId": "batch-ipm08",
       "scheduledDate": "2026-12-13",
-      "timeSlot": "Morning",
+      "timeSlot": "Afternoon",
       "status": "UPCOMING",
-      "sourceRowKey": "row-67-cricket-ipm07-vs-ipm08",
+      "sourceRowKey": "row-67-box-cricket-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-68",
       "seasonId": "season-2026-27",
-      "sportId": "sport-cricket",
-      "categoryId": "cat-boys",
+      "sportId": "sport-box-cricket",
+      "categoryId": "cat-girls",
       "batchAId": "batch-ipm06",
       "batchBId": "batch-ipm07",
       "scheduledDate": "2026-12-13",
-      "timeSlot": "Morning",
+      "timeSlot": "Afternoon",
       "status": "UPCOMING",
-      "sourceRowKey": "row-68-cricket-ipm06-vs-ipm07",
+      "sourceRowKey": "row-68-box-cricket-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
       "id": "match-season-2026-27-69",
       "seasonId": "season-2026-27",
-      "sportId": "sport-box-cricket",
-      "categoryId": "cat-girls",
-      "batchAId": "batch-ipm07",
-      "batchBId": "batch-ipm08",
-      "scheduledDate": "2026-12-13",
-      "timeSlot": "Afternoon",
-      "status": "UPCOMING",
-      "sourceRowKey": "row-69-box-cricket-ipm07-vs-ipm08",
-      "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
-    },
-    {
-      "id": "match-season-2026-27-70",
-      "seasonId": "season-2026-27",
-      "sportId": "sport-box-cricket",
-      "categoryId": "cat-girls",
-      "batchAId": "batch-ipm06",
-      "batchBId": "batch-ipm08",
-      "scheduledDate": "2026-12-13",
-      "timeSlot": "Afternoon",
-      "status": "UPCOMING",
-      "sourceRowKey": "row-70-box-cricket-ipm06-vs-ipm08",
-      "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
-    },
-    {
-      "id": "match-season-2026-27-71",
-      "seasonId": "season-2026-27",
-      "sportId": "sport-box-cricket",
-      "categoryId": "cat-girls",
-      "batchAId": "batch-ipm06",
-      "batchBId": "batch-ipm07",
-      "scheduledDate": "2026-12-13",
-      "timeSlot": "Afternoon",
-      "status": "UPCOMING",
-      "sourceRowKey": "row-71-box-cricket-ipm06-vs-ipm07",
-      "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
-    },
-    {
-      "id": "match-season-2026-27-72",
-      "seasonId": "season-2026-27",
       "sportId": "sport-football",
       "categoryId": "cat-boys",
-      "batchAId": "batch-ipm06",
+      "batchAId": "batch-ipm07",
       "batchBId": "batch-ipm08",
       "scheduledDate": "2026-12-11",
       "timeSlot": "Evening",
       "status": "UPCOMING",
-      "sourceRowKey": "row-72-football-ipm06-vs-ipm08",
+      "sourceRowKey": "row-69-football-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
-      "id": "match-season-2026-27-73",
+      "id": "match-season-2026-27-70",
       "seasonId": "season-2026-27",
       "sportId": "sport-football",
       "categoryId": "cat-boys",
-      "batchAId": "batch-ipm07",
+      "batchAId": "batch-ipm06",
       "batchBId": "batch-ipm08",
-      "scheduledDate": "2026-12-14",
+      "scheduledDate": "2026-12-15",
       "timeSlot": "Evening",
       "status": "UPCOMING",
-      "sourceRowKey": "row-73-football-ipm07-vs-ipm08",
+      "sourceRowKey": "row-70-football-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     },
     {
-      "id": "match-season-2026-27-74",
+      "id": "match-season-2026-27-71",
       "seasonId": "season-2026-27",
       "sportId": "sport-football",
       "categoryId": "cat-boys",
@@ -4658,9 +4684,55 @@
       "scheduledDate": "2026-12-22",
       "timeSlot": "Evening",
       "status": "UPCOMING",
-      "sourceRowKey": "row-74-football-ipm06-vs-ipm07",
+      "sourceRowKey": "row-71-football-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-27T18:06:46.754Z"
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
+    },
+    {
+      "id": "match-season-2026-27-72",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-volleyball",
+      "categoryId": "cat-boys",
+      "batchAId": "batch-ipm07",
+      "batchBId": "batch-ipm08",
+      "scheduledDate": "2026-12-14",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "sourceRowKey": "row-72-volleyball-ipm07-vs-ipm08",
+      "createdAt": "2026-11-27T10:45:19.303Z",
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
+    },
+    {
+      "id": "match-season-2026-27-73",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-volleyball",
+      "categoryId": "cat-boys",
+      "batchAId": "batch-ipm06",
+      "batchBId": "batch-ipm07",
+      "scheduledDate": "2026-12-14",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "sourceRowKey": "row-73-volleyball-ipm06-vs-ipm07",
+      "createdAt": "2026-11-27T10:45:19.303Z",
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
+    },
+    {
+      "id": "match-season-2026-27-74",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-volleyball",
+      "categoryId": "cat-boys",
+      "batchAId": "batch-ipm06",
+      "batchBId": "batch-ipm08",
+      "scheduledDate": "2026-12-14",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "sourceRowKey": "row-74-volleyball-ipm06-vs-ipm08",
+      "createdAt": "2026-11-27T10:45:19.303Z",
+      "updatedAt": "2026-11-30T05:19:14.932Z",
+      "isFlagged": false
     }
   ],
   "official_batch_scores": [
@@ -4692,7 +4764,7 @@
       },
       "sourceSheet": "2026-27",
       "sourceRow": 87,
-      "lastApprovedAt": "2026-11-27T10:45:19.304Z",
+      "lastApprovedAt": "2026-11-30T05:19:14.932Z",
       "lastApprovedBy": "official_import"
     },
     {
@@ -4723,7 +4795,7 @@
       },
       "sourceSheet": "2026-27",
       "sourceRow": 87,
-      "lastApprovedAt": "2026-11-27T10:45:19.304Z",
+      "lastApprovedAt": "2026-11-30T05:19:14.932Z",
       "lastApprovedBy": "official_import"
     },
     {
@@ -4754,7 +4826,7 @@
       },
       "sourceSheet": "2026-27",
       "sourceRow": 87,
-      "lastApprovedAt": "2026-11-27T10:45:19.304Z",
+      "lastApprovedAt": "2026-11-30T05:19:14.932Z",
       "lastApprovedBy": "official_import"
     },
     {
@@ -5143,11 +5215,11 @@
       "id": "poll-2026-1",
       "seasonId": "season-2026-27",
       "matchId": "match-season-2026-27-3",
-      "title": "Basketball Prediction: IPM06 vs IPM07",
-      "description": "Vote for who will win the Basketball clash in ATHLOS War of Batches 2026–27!",
+      "title": "Basketball Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Basketball (Boys) between IPM07 and IPM08 scheduled for 2026-12-01 (Evening).",
       "eligibleBatches": [
-        "batch-ipm06",
-        "batch-ipm07"
+        "batch-ipm07",
+        "batch-ipm08"
       ],
       "status": "OPEN",
       "createdAt": "2026-11-27T10:45:19.337Z",
@@ -5155,16 +5227,18 @@
       "matchDate": "2026-12-01",
       "session": "Evening",
       "closesAt": "2026-12-01T12:30:00.000Z",
-      "closingDisplay": "1 Dec 2026, 6:00 PM IST"
+      "closingDisplay": "2026-12-01, 06:00 PM IST",
+      "sport": "Basketball",
+      "category": "Boys"
     },
     {
       "id": "poll-2026-2",
       "seasonId": "season-2026-27",
       "matchId": "match-season-2026-27-4",
-      "title": "Basketball Prediction: IPM07 vs IPM08",
-      "description": "Vote for who will win the Basketball clash in ATHLOS War of Batches 2026–27!",
+      "title": "Basketball Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Basketball (Boys) between IPM06 and IPM08 scheduled for 2026-12-02 (Evening).",
       "eligibleBatches": [
-        "batch-ipm07",
+        "batch-ipm06",
         "batch-ipm08"
       ],
       "status": "OPEN",
@@ -5173,17 +5247,19 @@
       "matchDate": "2026-12-02",
       "session": "Evening",
       "closesAt": "2026-12-02T12:30:00.000Z",
-      "closingDisplay": "2 Dec 2026, 6:00 PM IST"
+      "closingDisplay": "2026-12-02, 06:00 PM IST",
+      "sport": "Basketball",
+      "category": "Boys"
     },
     {
       "id": "poll-2026-3",
       "seasonId": "season-2026-27",
       "matchId": "match-season-2026-27-5",
-      "title": "Basketball Prediction: IPM06 vs IPM08",
-      "description": "Vote for who will win the Basketball clash in ATHLOS War of Batches 2026–27!",
+      "title": "Basketball Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Basketball (Boys) between IPM06 and IPM07 scheduled for 2026-12-05 (Evening).",
       "eligibleBatches": [
         "batch-ipm06",
-        "batch-ipm08"
+        "batch-ipm07"
       ],
       "status": "OPEN",
       "createdAt": "2026-11-27T10:45:19.337Z",
@@ -5191,14 +5267,16 @@
       "matchDate": "2026-12-05",
       "session": "Evening",
       "closesAt": "2026-12-05T12:30:00.000Z",
-      "closingDisplay": "5 Dec 2026, 6:00 PM IST"
+      "closingDisplay": "2026-12-05, 06:00 PM IST",
+      "sport": "Basketball",
+      "category": "Boys"
     },
     {
       "id": "poll-2026-4",
       "seasonId": "season-2026-27",
       "matchId": "match-season-2026-27-6",
       "title": "Basketball Prediction: IPM07 vs IPM08",
-      "description": "Vote for who will win the Basketball clash in ATHLOS War of Batches 2026–27!",
+      "description": "Predict the winner for Basketball (Girls) between IPM07 and IPM08 scheduled for 2026-12-01 (Evening).",
       "eligibleBatches": [
         "batch-ipm07",
         "batch-ipm08"
@@ -5209,14 +5287,16 @@
       "matchDate": "2026-12-01",
       "session": "Evening",
       "closesAt": "2026-12-01T12:30:00.000Z",
-      "closingDisplay": "1 Dec 2026, 6:00 PM IST"
+      "closingDisplay": "2026-12-01, 06:00 PM IST",
+      "sport": "Basketball",
+      "category": "Girls"
     },
     {
       "id": "poll-2026-5",
       "seasonId": "season-2026-27",
       "matchId": "match-season-2026-27-7",
       "title": "Basketball Prediction: IPM06 vs IPM07",
-      "description": "Vote for who will win the Basketball clash in ATHLOS War of Batches 2026–27!",
+      "description": "Predict the winner for Basketball (Girls) between IPM06 and IPM07 scheduled for 2026-12-02 (Evening).",
       "eligibleBatches": [
         "batch-ipm06",
         "batch-ipm07"
@@ -5227,14 +5307,16 @@
       "matchDate": "2026-12-02",
       "session": "Evening",
       "closesAt": "2026-12-02T12:30:00.000Z",
-      "closingDisplay": "2 Dec 2026, 6:00 PM IST"
+      "closingDisplay": "2026-12-02, 06:00 PM IST",
+      "sport": "Basketball",
+      "category": "Girls"
     },
     {
       "id": "poll-2026-6",
       "seasonId": "season-2026-27",
       "matchId": "match-season-2026-27-8",
       "title": "Basketball Prediction: IPM06 vs IPM08",
-      "description": "Vote for who will win the Basketball clash in ATHLOS War of Batches 2026–27!",
+      "description": "Predict the winner for Basketball (Girls) between IPM06 and IPM08 scheduled for 2026-12-05 (Evening).",
       "eligibleBatches": [
         "batch-ipm06",
         "batch-ipm08"
@@ -5245,7 +5327,1263 @@
       "matchDate": "2026-12-05",
       "session": "Evening",
       "closesAt": "2026-12-05T12:30:00.000Z",
-      "closingDisplay": "5 Dec 2026, 6:00 PM IST"
+      "closingDisplay": "2026-12-05, 06:00 PM IST",
+      "sport": "Basketball",
+      "category": "Girls"
+    },
+    {
+      "id": "poll-match-season-2026-27-9",
+      "matchId": "match-season-2026-27-9",
+      "seasonId": "season-2026-27",
+      "title": "Futsal Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Futsal (Boys) between IPM06 and IPM08 scheduled for 2026-12-02 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Futsal",
+      "category": "Boys",
+      "matchDate": "2026-12-02",
+      "session": "Morning",
+      "closesAt": "2026-12-02T00:30:00.000Z",
+      "closingDisplay": "2026-12-02, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-10",
+      "matchId": "match-season-2026-27-10",
+      "seasonId": "season-2026-27",
+      "title": "Futsal Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Futsal (Boys) between IPM07 and IPM08 scheduled for 2026-12-03 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Futsal",
+      "category": "Boys",
+      "matchDate": "2026-12-03",
+      "session": "Morning",
+      "closesAt": "2026-12-03T00:30:00.000Z",
+      "closingDisplay": "2026-12-03, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-11",
+      "matchId": "match-season-2026-27-11",
+      "seasonId": "season-2026-27",
+      "title": "Futsal Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Futsal (Boys) between IPM06 and IPM07 scheduled for 2026-12-04 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Futsal",
+      "category": "Boys",
+      "matchDate": "2026-12-04",
+      "session": "Morning",
+      "closesAt": "2026-12-04T00:30:00.000Z",
+      "closingDisplay": "2026-12-04, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-12",
+      "matchId": "match-season-2026-27-12",
+      "seasonId": "season-2026-27",
+      "title": "Futsal Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Futsal (Girls) between IPM07 and IPM08 scheduled for 2026-12-02 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Futsal",
+      "category": "Girls",
+      "matchDate": "2026-12-02",
+      "session": "Morning",
+      "closesAt": "2026-12-02T00:30:00.000Z",
+      "closingDisplay": "2026-12-02, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-13",
+      "matchId": "match-season-2026-27-13",
+      "seasonId": "season-2026-27",
+      "title": "Futsal Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Futsal (Girls) between IPM06 and IPM08 scheduled for 2026-12-03 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Futsal",
+      "category": "Girls",
+      "matchDate": "2026-12-03",
+      "session": "Morning",
+      "closesAt": "2026-12-03T00:30:00.000Z",
+      "closingDisplay": "2026-12-03, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-14",
+      "matchId": "match-season-2026-27-14",
+      "seasonId": "season-2026-27",
+      "title": "Futsal Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Futsal (Girls) between IPM06 and IPM08 scheduled for 2026-12-04 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Futsal",
+      "category": "Girls",
+      "matchDate": "2026-12-04",
+      "session": "Morning",
+      "closesAt": "2026-12-04T00:30:00.000Z",
+      "closingDisplay": "2026-12-04, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-15",
+      "matchId": "match-season-2026-27-15",
+      "seasonId": "season-2026-27",
+      "title": "Dodgeball Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Dodgeball (Girls) between IPM07 and IPM08 scheduled for 2026-12-03 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Dodgeball",
+      "category": "Girls",
+      "matchDate": "2026-12-03",
+      "session": "Evening",
+      "closesAt": "2026-12-03T12:30:00.000Z",
+      "closingDisplay": "2026-12-03, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-16",
+      "matchId": "match-season-2026-27-16",
+      "seasonId": "season-2026-27",
+      "title": "Dodgeball Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Dodgeball (Girls) between IPM06 and IPM07 scheduled for 2026-12-03 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Dodgeball",
+      "category": "Girls",
+      "matchDate": "2026-12-03",
+      "session": "Evening",
+      "closesAt": "2026-12-03T12:30:00.000Z",
+      "closingDisplay": "2026-12-03, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-17",
+      "matchId": "match-season-2026-27-17",
+      "seasonId": "season-2026-27",
+      "title": "Dodgeball Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Dodgeball (Girls) between IPM06 and IPM08 scheduled for 2026-12-03 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Dodgeball",
+      "category": "Girls",
+      "matchDate": "2026-12-03",
+      "session": "Evening",
+      "closesAt": "2026-12-03T12:30:00.000Z",
+      "closingDisplay": "2026-12-03, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-18",
+      "matchId": "match-season-2026-27-18",
+      "seasonId": "season-2026-27",
+      "title": "Throwball Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Throwball (Girls) between IPM07 and IPM08 scheduled for 2026-12-06 (Afternoon).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Throwball",
+      "category": "Girls",
+      "matchDate": "2026-12-06",
+      "session": "Afternoon",
+      "closesAt": "2026-12-06T12:30:00.000Z",
+      "closingDisplay": "2026-12-06, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-19",
+      "matchId": "match-season-2026-27-19",
+      "seasonId": "season-2026-27",
+      "title": "Throwball Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Throwball (Girls) between IPM06 and IPM07 scheduled for 2026-12-06 (Afternoon).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Throwball",
+      "category": "Girls",
+      "matchDate": "2026-12-06",
+      "session": "Afternoon",
+      "closesAt": "2026-12-06T12:30:00.000Z",
+      "closingDisplay": "2026-12-06, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-20",
+      "matchId": "match-season-2026-27-20",
+      "seasonId": "season-2026-27",
+      "title": "Throwball Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Throwball (Girls) between IPM06 and IPM08 scheduled for 2026-12-06 (Afternoon).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Throwball",
+      "category": "Girls",
+      "matchDate": "2026-12-06",
+      "session": "Afternoon",
+      "closesAt": "2026-12-06T12:30:00.000Z",
+      "closingDisplay": "2026-12-06, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-21",
+      "matchId": "match-season-2026-27-21",
+      "seasonId": "season-2026-27",
+      "title": "Kho-Kho Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Kho-Kho (Girls) between IPM06 and IPM07 scheduled for 2026-12-07 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Kho-Kho",
+      "category": "Girls",
+      "matchDate": "2026-12-07",
+      "session": "Morning",
+      "closesAt": "2026-12-07T00:30:00.000Z",
+      "closingDisplay": "2026-12-07, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-22",
+      "matchId": "match-season-2026-27-22",
+      "seasonId": "season-2026-27",
+      "title": "Kho-Kho Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Kho-Kho (Girls) between IPM07 and IPM08 scheduled for 2026-12-07 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Kho-Kho",
+      "category": "Girls",
+      "matchDate": "2026-12-07",
+      "session": "Morning",
+      "closesAt": "2026-12-07T00:30:00.000Z",
+      "closingDisplay": "2026-12-07, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-23",
+      "matchId": "match-season-2026-27-23",
+      "seasonId": "season-2026-27",
+      "title": "Kho-Kho Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Kho-Kho (Girls) between IPM06 and IPM08 scheduled for 2026-12-07 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Kho-Kho",
+      "category": "Girls",
+      "matchDate": "2026-12-07",
+      "session": "Morning",
+      "closesAt": "2026-12-07T00:30:00.000Z",
+      "closingDisplay": "2026-12-07, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-24",
+      "matchId": "match-season-2026-27-24",
+      "seasonId": "season-2026-27",
+      "title": "Kho-Kho Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Kho-Kho (Boys) between IPM06 and IPM08 scheduled for 2026-12-07 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Kho-Kho",
+      "category": "Boys",
+      "matchDate": "2026-12-07",
+      "session": "Morning",
+      "closesAt": "2026-12-07T00:30:00.000Z",
+      "closingDisplay": "2026-12-07, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-25",
+      "matchId": "match-season-2026-27-25",
+      "seasonId": "season-2026-27",
+      "title": "Kho-Kho Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Kho-Kho (Boys) between IPM06 and IPM07 scheduled for 2026-12-07 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Kho-Kho",
+      "category": "Boys",
+      "matchDate": "2026-12-07",
+      "session": "Morning",
+      "closesAt": "2026-12-07T00:30:00.000Z",
+      "closingDisplay": "2026-12-07, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-26",
+      "matchId": "match-season-2026-27-26",
+      "seasonId": "season-2026-27",
+      "title": "Kho-Kho Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Kho-Kho (Boys) between IPM07 and IPM08 scheduled for 2026-12-07 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Kho-Kho",
+      "category": "Boys",
+      "matchDate": "2026-12-07",
+      "session": "Morning",
+      "closesAt": "2026-12-07T00:30:00.000Z",
+      "closingDisplay": "2026-12-07, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-27",
+      "matchId": "match-season-2026-27-27",
+      "seasonId": "season-2026-27",
+      "title": "Badminton Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Badminton (Boys) between IPM07 and IPM08 scheduled for 2026-12-08 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Badminton",
+      "category": "Boys",
+      "matchDate": "2026-12-08",
+      "session": "Morning",
+      "closesAt": "2026-12-08T00:30:00.000Z",
+      "closingDisplay": "2026-12-08, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-28",
+      "matchId": "match-season-2026-27-28",
+      "seasonId": "season-2026-27",
+      "title": "Badminton Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Badminton (Boys) between IPM06 and IPM07 scheduled for 2026-12-09 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Badminton",
+      "category": "Boys",
+      "matchDate": "2026-12-09",
+      "session": "Morning",
+      "closesAt": "2026-12-09T00:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-29",
+      "matchId": "match-season-2026-27-29",
+      "seasonId": "season-2026-27",
+      "title": "Badminton Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Badminton (Boys) between IPM06 and IPM08 scheduled for 2026-12-09 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Badminton",
+      "category": "Boys",
+      "matchDate": "2026-12-09",
+      "session": "Morning",
+      "closesAt": "2026-12-09T00:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-30",
+      "matchId": "match-season-2026-27-30",
+      "seasonId": "season-2026-27",
+      "title": "Badminton Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Badminton (Girls) between IPM06 and IPM07 scheduled for 2026-12-08 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Badminton",
+      "category": "Girls",
+      "matchDate": "2026-12-08",
+      "session": "Morning",
+      "closesAt": "2026-12-08T00:30:00.000Z",
+      "closingDisplay": "2026-12-08, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-31",
+      "matchId": "match-season-2026-27-31",
+      "seasonId": "season-2026-27",
+      "title": "Badminton Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Badminton (Girls) between IPM06 and IPM08 scheduled for 2026-12-14 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Badminton",
+      "category": "Girls",
+      "matchDate": "2026-12-14",
+      "session": "Morning",
+      "closesAt": "2026-12-14T00:30:00.000Z",
+      "closingDisplay": "2026-12-14, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-32",
+      "matchId": "match-season-2026-27-32",
+      "seasonId": "season-2026-27",
+      "title": "Badminton Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Badminton (Girls) between IPM07 and IPM08 scheduled for 2026-12-14 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Badminton",
+      "category": "Girls",
+      "matchDate": "2026-12-14",
+      "session": "Morning",
+      "closesAt": "2026-12-14T00:30:00.000Z",
+      "closingDisplay": "2026-12-14, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-33",
+      "matchId": "match-season-2026-27-33",
+      "seasonId": "season-2026-27",
+      "title": "Tug of War Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Tug of War (Boys) between IPM06 and IPM08 scheduled for 2026-12-08 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Tug of War",
+      "category": "Boys",
+      "matchDate": "2026-12-08",
+      "session": "Evening",
+      "closesAt": "2026-12-08T12:30:00.000Z",
+      "closingDisplay": "2026-12-08, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-34",
+      "matchId": "match-season-2026-27-34",
+      "seasonId": "season-2026-27",
+      "title": "Tug of War Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Tug of War (Boys) between IPM07 and IPM08 scheduled for 2026-12-08 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Tug of War",
+      "category": "Boys",
+      "matchDate": "2026-12-08",
+      "session": "Evening",
+      "closesAt": "2026-12-08T12:30:00.000Z",
+      "closingDisplay": "2026-12-08, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-35",
+      "matchId": "match-season-2026-27-35",
+      "seasonId": "season-2026-27",
+      "title": "Tug of War Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Tug of War (Boys) between IPM06 and IPM07 scheduled for 2026-12-08 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Tug of War",
+      "category": "Boys",
+      "matchDate": "2026-12-08",
+      "session": "Evening",
+      "closesAt": "2026-12-08T12:30:00.000Z",
+      "closingDisplay": "2026-12-08, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-36",
+      "matchId": "match-season-2026-27-36",
+      "seasonId": "season-2026-27",
+      "title": "Tug of War Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Tug of War (Girls) between IPM06 and IPM08 scheduled for 2026-12-08 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Tug of War",
+      "category": "Girls",
+      "matchDate": "2026-12-08",
+      "session": "Evening",
+      "closesAt": "2026-12-08T12:30:00.000Z",
+      "closingDisplay": "2026-12-08, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-37",
+      "matchId": "match-season-2026-27-37",
+      "seasonId": "season-2026-27",
+      "title": "Tug of War Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Tug of War (Girls) between IPM06 and IPM07 scheduled for 2026-12-08 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Tug of War",
+      "category": "Girls",
+      "matchDate": "2026-12-08",
+      "session": "Evening",
+      "closesAt": "2026-12-08T12:30:00.000Z",
+      "closingDisplay": "2026-12-08, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-38",
+      "matchId": "match-season-2026-27-38",
+      "seasonId": "season-2026-27",
+      "title": "Tug of War Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Tug of War (Girls) between IPM07 and IPM08 scheduled for 2026-12-08 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Tug of War",
+      "category": "Girls",
+      "matchDate": "2026-12-08",
+      "session": "Evening",
+      "closesAt": "2026-12-08T12:30:00.000Z",
+      "closingDisplay": "2026-12-08, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-39",
+      "matchId": "match-season-2026-27-39",
+      "seasonId": "season-2026-27",
+      "title": "Chess Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Chess (Boys) between IPM07 and IPM08 scheduled for 2026-12-09 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Chess",
+      "category": "Boys",
+      "matchDate": "2026-12-09",
+      "session": "Evening",
+      "closesAt": "2026-12-09T12:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-40",
+      "matchId": "match-season-2026-27-40",
+      "seasonId": "season-2026-27",
+      "title": "Chess Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Chess (Boys) between IPM06 and IPM07 scheduled for 2026-12-09 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Chess",
+      "category": "Boys",
+      "matchDate": "2026-12-09",
+      "session": "Evening",
+      "closesAt": "2026-12-09T12:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-41",
+      "matchId": "match-season-2026-27-41",
+      "seasonId": "season-2026-27",
+      "title": "Chess Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Chess (Boys) between IPM06 and IPM08 scheduled for 2026-12-09 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Chess",
+      "category": "Boys",
+      "matchDate": "2026-12-09",
+      "session": "Evening",
+      "closesAt": "2026-12-09T12:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-42",
+      "matchId": "match-season-2026-27-42",
+      "seasonId": "season-2026-27",
+      "title": "Chess Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Chess (Girls) between IPM06 and IPM08 scheduled for 2026-12-09 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Chess",
+      "category": "Girls",
+      "matchDate": "2026-12-09",
+      "session": "Evening",
+      "closesAt": "2026-12-09T12:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-43",
+      "matchId": "match-season-2026-27-43",
+      "seasonId": "season-2026-27",
+      "title": "Chess Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Chess (Girls) between IPM06 and IPM07 scheduled for 2026-12-09 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Chess",
+      "category": "Girls",
+      "matchDate": "2026-12-09",
+      "session": "Evening",
+      "closesAt": "2026-12-09T12:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-44",
+      "matchId": "match-season-2026-27-44",
+      "seasonId": "season-2026-27",
+      "title": "Chess Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Chess (Girls) between IPM07 and IPM08 scheduled for 2026-12-09 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Chess",
+      "category": "Girls",
+      "matchDate": "2026-12-09",
+      "session": "Evening",
+      "closesAt": "2026-12-09T12:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-45",
+      "matchId": "match-season-2026-27-45",
+      "seasonId": "season-2026-27",
+      "title": "Carrom Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Carrom (Boys) between IPM06 and IPM07 scheduled for 2026-12-09 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Carrom",
+      "category": "Boys",
+      "matchDate": "2026-12-09",
+      "session": "Evening",
+      "closesAt": "2026-12-09T12:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-46",
+      "matchId": "match-season-2026-27-46",
+      "seasonId": "season-2026-27",
+      "title": "Carrom Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Carrom (Boys) between IPM06 and IPM08 scheduled for 2026-12-09 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Carrom",
+      "category": "Boys",
+      "matchDate": "2026-12-09",
+      "session": "Evening",
+      "closesAt": "2026-12-09T12:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-47",
+      "matchId": "match-season-2026-27-47",
+      "seasonId": "season-2026-27",
+      "title": "Carrom Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Carrom (Boys) between IPM07 and IPM08 scheduled for 2026-12-09 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Carrom",
+      "category": "Boys",
+      "matchDate": "2026-12-09",
+      "session": "Evening",
+      "closesAt": "2026-12-09T12:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-48",
+      "matchId": "match-season-2026-27-48",
+      "seasonId": "season-2026-27",
+      "title": "Carrom Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Carrom (Girls) between IPM07 and IPM08 scheduled for 2026-12-09 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Carrom",
+      "category": "Girls",
+      "matchDate": "2026-12-09",
+      "session": "Evening",
+      "closesAt": "2026-12-09T12:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-49",
+      "matchId": "match-season-2026-27-49",
+      "seasonId": "season-2026-27",
+      "title": "Carrom Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Carrom (Girls) between IPM06 and IPM07 scheduled for 2026-12-09 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Carrom",
+      "category": "Girls",
+      "matchDate": "2026-12-09",
+      "session": "Evening",
+      "closesAt": "2026-12-09T12:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-50",
+      "matchId": "match-season-2026-27-50",
+      "seasonId": "season-2026-27",
+      "title": "Carrom Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Carrom (Girls) between IPM06 and IPM08 scheduled for 2026-12-09 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Carrom",
+      "category": "Girls",
+      "matchDate": "2026-12-09",
+      "session": "Evening",
+      "closesAt": "2026-12-09T12:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-51",
+      "matchId": "match-season-2026-27-51",
+      "seasonId": "season-2026-27",
+      "title": "Table Tennis Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Table Tennis (Girls) between IPM07 and IPM08 scheduled for 2026-12-08 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Table Tennis",
+      "category": "Girls",
+      "matchDate": "2026-12-08",
+      "session": "Morning",
+      "closesAt": "2026-12-08T00:30:00.000Z",
+      "closingDisplay": "2026-12-08, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-52",
+      "matchId": "match-season-2026-27-52",
+      "seasonId": "season-2026-27",
+      "title": "Table Tennis Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Table Tennis (Girls) between IPM06 and IPM08 scheduled for 2026-12-08 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Table Tennis",
+      "category": "Girls",
+      "matchDate": "2026-12-08",
+      "session": "Morning",
+      "closesAt": "2026-12-08T00:30:00.000Z",
+      "closingDisplay": "2026-12-08, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-53",
+      "matchId": "match-season-2026-27-53",
+      "seasonId": "season-2026-27",
+      "title": "Table Tennis Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Table Tennis (Girls) between IPM06 and IPM07 scheduled for 2026-12-08 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Table Tennis",
+      "category": "Girls",
+      "matchDate": "2026-12-08",
+      "session": "Morning",
+      "closesAt": "2026-12-08T00:30:00.000Z",
+      "closingDisplay": "2026-12-08, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-54",
+      "matchId": "match-season-2026-27-54",
+      "seasonId": "season-2026-27",
+      "title": "Table Tennis Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Table Tennis (Boys) between IPM06 and IPM08 scheduled for 2026-12-09 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Table Tennis",
+      "category": "Boys",
+      "matchDate": "2026-12-09",
+      "session": "Morning",
+      "closesAt": "2026-12-09T00:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-55",
+      "matchId": "match-season-2026-27-55",
+      "seasonId": "season-2026-27",
+      "title": "Table Tennis Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Table Tennis (Boys) between IPM07 and IPM08 scheduled for 2026-12-09 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Table Tennis",
+      "category": "Boys",
+      "matchDate": "2026-12-09",
+      "session": "Morning",
+      "closesAt": "2026-12-09T00:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-56",
+      "matchId": "match-season-2026-27-56",
+      "seasonId": "season-2026-27",
+      "title": "Table Tennis Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Table Tennis (Boys) between IPM06 and IPM07 scheduled for 2026-12-09 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Table Tennis",
+      "category": "Boys",
+      "matchDate": "2026-12-09",
+      "session": "Morning",
+      "closesAt": "2026-12-09T00:30:00.000Z",
+      "closingDisplay": "2026-12-09, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-57",
+      "matchId": "match-season-2026-27-57",
+      "seasonId": "season-2026-27",
+      "title": "Tennis Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Tennis (Boys) between IPM07 and IPM08 scheduled for 2026-12-10 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Tennis",
+      "category": "Boys",
+      "matchDate": "2026-12-10",
+      "session": "Morning",
+      "closesAt": "2026-12-10T00:30:00.000Z",
+      "closingDisplay": "2026-12-10, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-58",
+      "matchId": "match-season-2026-27-58",
+      "seasonId": "season-2026-27",
+      "title": "Tennis Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Tennis (Boys) between IPM06 and IPM08 scheduled for 2026-12-11 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Tennis",
+      "category": "Boys",
+      "matchDate": "2026-12-11",
+      "session": "Morning",
+      "closesAt": "2026-12-11T00:30:00.000Z",
+      "closingDisplay": "2026-12-11, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-59",
+      "matchId": "match-season-2026-27-59",
+      "seasonId": "season-2026-27",
+      "title": "Tennis Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Tennis (Boys) between IPM06 and IPM07 scheduled for 2026-12-12 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Tennis",
+      "category": "Boys",
+      "matchDate": "2026-12-12",
+      "session": "Morning",
+      "closesAt": "2026-12-12T00:30:00.000Z",
+      "closingDisplay": "2026-12-12, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-60",
+      "matchId": "match-season-2026-27-60",
+      "seasonId": "season-2026-27",
+      "title": "Tennis Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Tennis (Girls) between IPM06 and IPM08 scheduled for 2026-12-10 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Tennis",
+      "category": "Girls",
+      "matchDate": "2026-12-10",
+      "session": "Morning",
+      "closesAt": "2026-12-10T00:30:00.000Z",
+      "closingDisplay": "2026-12-10, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-61",
+      "matchId": "match-season-2026-27-61",
+      "seasonId": "season-2026-27",
+      "title": "Tennis Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Tennis (Girls) between IPM07 and IPM08 scheduled for 2026-12-11 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Tennis",
+      "category": "Girls",
+      "matchDate": "2026-12-11",
+      "session": "Morning",
+      "closesAt": "2026-12-11T00:30:00.000Z",
+      "closingDisplay": "2026-12-11, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-62",
+      "matchId": "match-season-2026-27-62",
+      "seasonId": "season-2026-27",
+      "title": "Tennis Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Tennis (Girls) between IPM06 and IPM07 scheduled for 2026-12-12 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Tennis",
+      "category": "Girls",
+      "matchDate": "2026-12-12",
+      "session": "Morning",
+      "closesAt": "2026-12-12T00:30:00.000Z",
+      "closingDisplay": "2026-12-12, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-63",
+      "matchId": "match-season-2026-27-63",
+      "seasonId": "season-2026-27",
+      "title": "Cricket Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Cricket (Boys) between IPM06 and IPM08 scheduled for 2026-12-13 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Cricket",
+      "category": "Boys",
+      "matchDate": "2026-12-13",
+      "session": "Morning",
+      "closesAt": "2026-12-13T00:30:00.000Z",
+      "closingDisplay": "2026-12-13, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-64",
+      "matchId": "match-season-2026-27-64",
+      "seasonId": "season-2026-27",
+      "title": "Cricket Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Cricket (Boys) between IPM07 and IPM08 scheduled for 2026-12-13 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Cricket",
+      "category": "Boys",
+      "matchDate": "2026-12-13",
+      "session": "Morning",
+      "closesAt": "2026-12-13T00:30:00.000Z",
+      "closingDisplay": "2026-12-13, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-65",
+      "matchId": "match-season-2026-27-65",
+      "seasonId": "season-2026-27",
+      "title": "Cricket Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Cricket (Boys) between IPM06 and IPM07 scheduled for 2026-12-13 (Morning).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Cricket",
+      "category": "Boys",
+      "matchDate": "2026-12-13",
+      "session": "Morning",
+      "closesAt": "2026-12-13T00:30:00.000Z",
+      "closingDisplay": "2026-12-13, 06:00 AM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-66",
+      "matchId": "match-season-2026-27-66",
+      "seasonId": "season-2026-27",
+      "title": "Box Cricket Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Box Cricket (Girls) between IPM07 and IPM08 scheduled for 2026-12-13 (Afternoon).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Box Cricket",
+      "category": "Girls",
+      "matchDate": "2026-12-13",
+      "session": "Afternoon",
+      "closesAt": "2026-12-13T12:30:00.000Z",
+      "closingDisplay": "2026-12-13, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-67",
+      "matchId": "match-season-2026-27-67",
+      "seasonId": "season-2026-27",
+      "title": "Box Cricket Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Box Cricket (Girls) between IPM06 and IPM08 scheduled for 2026-12-13 (Afternoon).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Box Cricket",
+      "category": "Girls",
+      "matchDate": "2026-12-13",
+      "session": "Afternoon",
+      "closesAt": "2026-12-13T12:30:00.000Z",
+      "closingDisplay": "2026-12-13, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-68",
+      "matchId": "match-season-2026-27-68",
+      "seasonId": "season-2026-27",
+      "title": "Box Cricket Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Box Cricket (Girls) between IPM06 and IPM07 scheduled for 2026-12-13 (Afternoon).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Box Cricket",
+      "category": "Girls",
+      "matchDate": "2026-12-13",
+      "session": "Afternoon",
+      "closesAt": "2026-12-13T12:30:00.000Z",
+      "closingDisplay": "2026-12-13, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-69",
+      "matchId": "match-season-2026-27-69",
+      "seasonId": "season-2026-27",
+      "title": "Football Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Football (Boys) between IPM07 and IPM08 scheduled for 2026-12-11 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Football",
+      "category": "Boys",
+      "matchDate": "2026-12-11",
+      "session": "Evening",
+      "closesAt": "2026-12-11T12:30:00.000Z",
+      "closingDisplay": "2026-12-11, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-70",
+      "matchId": "match-season-2026-27-70",
+      "seasonId": "season-2026-27",
+      "title": "Football Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Football (Boys) between IPM06 and IPM08 scheduled for 2026-12-15 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Football",
+      "category": "Boys",
+      "matchDate": "2026-12-15",
+      "session": "Evening",
+      "closesAt": "2026-12-15T12:30:00.000Z",
+      "closingDisplay": "2026-12-15, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-71",
+      "matchId": "match-season-2026-27-71",
+      "seasonId": "season-2026-27",
+      "title": "Football Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Football (Boys) between IPM06 and IPM07 scheduled for 2026-12-22 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Football",
+      "category": "Boys",
+      "matchDate": "2026-12-22",
+      "session": "Evening",
+      "closesAt": "2026-12-22T12:30:00.000Z",
+      "closingDisplay": "2026-12-22, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-72",
+      "matchId": "match-season-2026-27-72",
+      "seasonId": "season-2026-27",
+      "title": "Volleyball Prediction: IPM07 vs IPM08",
+      "description": "Predict the winner for Volleyball (Boys) between IPM07 and IPM08 scheduled for 2026-12-14 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Volleyball",
+      "category": "Boys",
+      "matchDate": "2026-12-14",
+      "session": "Evening",
+      "closesAt": "2026-12-14T12:30:00.000Z",
+      "closingDisplay": "2026-12-14, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-73",
+      "matchId": "match-season-2026-27-73",
+      "seasonId": "season-2026-27",
+      "title": "Volleyball Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Volleyball (Boys) between IPM06 and IPM07 scheduled for 2026-12-14 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07"
+      ],
+      "sport": "Volleyball",
+      "category": "Boys",
+      "matchDate": "2026-12-14",
+      "session": "Evening",
+      "closesAt": "2026-12-14T12:30:00.000Z",
+      "closingDisplay": "2026-12-14, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-74",
+      "matchId": "match-season-2026-27-74",
+      "seasonId": "season-2026-27",
+      "title": "Volleyball Prediction: IPM06 vs IPM08",
+      "description": "Predict the winner for Volleyball (Boys) between IPM06 and IPM08 scheduled for 2026-12-14 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm08"
+      ],
+      "sport": "Volleyball",
+      "category": "Boys",
+      "matchDate": "2026-12-14",
+      "session": "Evening",
+      "closesAt": "2026-12-14T12:30:00.000Z",
+      "closingDisplay": "2026-12-14, 06:00 PM IST",
+      "status": "OPEN",
+      "openedAt": "2026-11-30T05:19:14.932Z"
     }
   ],
   "poll_votes": [],
@@ -5340,6 +6678,19 @@
       },
       "ip": "127.0.0.1",
       "createdAt": "2026-11-27T18:10:04.226Z"
+    },
+    {
+      "id": "audit-reconcile-1796015954943",
+      "actor": "admin:google_sheet_audit",
+      "action": "GOOGLE_SHEETS_FULL_RECONCILIATION",
+      "entityType": "MATCHES_POLLS_SCORES",
+      "details": {
+        "matchesReconciled": 72,
+        "updatedCount": 22,
+        "pollsCount": 72,
+        "note": "Authoritative alignment with Google Spreadsheet 1C7RNiyTwUwb5b6kQ7DRJFZDLqivcqthvUDmvGrGt6TE"
+      },
+      "createdAt": "2026-11-30T05:19:14.932Z"
     }
   ],
   "admin_users": [
