@@ -7,7 +7,7 @@ import { getActiveSeason } from '@/lib/db/public';
 import { parseExcelWorkbook } from '@/lib/importer/excel';
 import { syncHighlightsFromMatches } from '@/lib/importer/approval';
 import { revalidatePath } from 'next/cache';
-import { Match, OfficialBatchScore, Poll, TournamentNotification } from '@/lib/types';
+import { Match, OfficialBatchScore, Poll, PollStatus, TournamentNotification } from '@/lib/types';
 import { calculatePollDeadline, isPollClosed } from '@/lib/polls/deadlines';
 
 let isSyncRunning = false;
@@ -187,7 +187,8 @@ export async function syncGoogleSheet(
       const bAId = batchIdMap[row.batchACode] || row.batchACode;
       const bBId = row.batchBCode ? (batchIdMap[row.batchBCode] || row.batchBCode) : undefined;
 
-      const sportSlug = row.sportName.toLowerCase().replace(/[^a-z0-9]/g, '-');
+      const isAthletics = (row.sportName || '').toLowerCase().includes('athletics');
+      const sportSlug = isAthletics ? 'athletics' : row.sportName.toLowerCase().replace(/[^a-z0-9]/g, '-');
       const sportId = sportsMap[sportSlug] || sportsMap[row.sportName.toLowerCase()] || `sport-${sportSlug}`;
       const categoryId = row.formatName && row.formatName.toLowerCase().includes('girl') ? 'cat-girls' : 'cat-boys';
 
@@ -216,6 +217,10 @@ export async function syncGoogleSheet(
           status: row.status,
           rawScore: row.rawScore,
           winnerBatchId,
+          structuredResult: {
+            eventName: row.formatName,
+            contendersRaw: row.contendersRaw,
+          },
           sourceRowKey: targetRowKey,
           isFlagged: false,
           createdAt: now,
@@ -262,6 +267,10 @@ export async function syncGoogleSheet(
             timeSlot: row.timeSlot || existing.timeSlot,
             rawScore: row.rawScore || undefined,
             winnerBatchId: winnerBatchId || undefined,
+            structuredResult: {
+              eventName: row.formatName,
+              contendersRaw: row.contendersRaw,
+            },
             status: row.status,
             sourceRowKey: targetRowKey,
             isFlagged: false,
@@ -547,20 +556,55 @@ function syncTournamentEntities(
   }
 
   // 2. Synchronize all Prediction Polls from Fixtures
+  const b06 = batches.find((b) => b.code === 'IPM06');
+  const b07 = batches.find((b) => b.code === 'IPM07');
+  const b08 = batches.find((b) => b.code === 'IPM08');
+
   for (const match of allMatches) {
     const bA = batches.find((b) => b.id === match.batchAId);
     const bB = batches.find((b) => b.id === match.batchBId);
-    if (!bA || !bB) continue;
 
     const sport = sports.find((s) => s.id === match.sportId);
     const sportName = sport ? sport.name : 'Match';
-    const catName = match.categoryId === 'cat-girls' ? 'Girls' : 'Boys';
+    const isAthletics = (sport?.slug === 'athletics') || (sport?.name?.toLowerCase().includes('athletics'));
+
+    const eventName = match.structuredResult?.eventName || match.rawScore || '';
+    const catName = isAthletics
+      ? (eventName.toLowerCase().includes('girl') ? 'Girls' : 'Boys')
+      : (match.categoryId === 'cat-girls' ? 'Girls' : 'Boys');
+
+    const eligibleBatches: string[] = isAthletics
+      ? [b06?.id, b07?.id, b08?.id].filter(Boolean) as string[]
+      : (bA && bB ? [bA.id, bB.id] : []);
+
+    if (eligibleBatches.length < 2) continue;
+
+    const contendersText = isAthletics
+      ? 'IPM06 vs IPM07 vs IPM08'
+      : `${bA?.code} vs ${bB?.code}`;
+
+    const pollTitle = isAthletics
+      ? `Athletics: ${eventName || 'Track & Field'}`
+      : `${sportName} Prediction: ${contendersText}`;
+
+    const pollDesc = isAthletics
+      ? `Predict the winner for Athletics (${eventName || 'Track & Field'}) between IPM06, IPM07, and IPM08 scheduled for ${match.scheduledDate} (${match.timeSlot}).`
+      : `Predict the winner for ${sportName} (${catName}) between ${bA?.code} and ${bB?.code} scheduled for ${match.scheduledDate} (${match.timeSlot}).`;
 
     const deadline = calculatePollDeadline(match.scheduledDate, match.timeSlot);
+    const openDate = new Date(deadline.opensAt);
     const deadlineDate = new Date(deadline.closesAt);
     const isPastDeadline = now >= deadlineDate;
     const isMatchEnded = match.status === 'COMPLETED' || match.status === 'CANCELLED';
-    const computedStatus = isPastDeadline || isMatchEnded ? 'CLOSED' : 'OPEN';
+
+    let computedStatus: PollStatus = 'OPEN';
+    if (isPastDeadline || isMatchEnded) {
+      computedStatus = 'CLOSED';
+    } else if (now < openDate) {
+      computedStatus = 'UPCOMING';
+    } else {
+      computedStatus = 'OPEN';
+    }
 
     const pollId = `poll-${match.id}`;
     let existingPoll = db.findById('polls', pollId);
@@ -574,13 +618,15 @@ function syncTournamentEntities(
         id: pollId,
         matchId: match.id,
         seasonId,
-        title: `${sportName} Prediction: ${bA.code} vs ${bB.code}`,
-        description: `Predict the winner for ${sportName} (${catName}) between ${bA.code} and ${bB.code} scheduled for ${match.scheduledDate} (${match.timeSlot}).`,
-        eligibleBatches: [bA.id, bB.id],
+        title: pollTitle,
+        description: pollDesc,
+        eligibleBatches,
         sport: sportName,
         category: catName,
         matchDate: match.scheduledDate,
         session: match.timeSlot,
+        opensAt: deadline.opensAt,
+        openingDisplay: deadline.openingDisplay,
         closesAt: deadline.closesAt,
         closingDisplay: deadline.closingDisplay,
         status: computedStatus,
@@ -595,8 +641,8 @@ function syncTournamentEntities(
       if (computedStatus === 'OPEN') {
         const notif = createNotification(
           'POLL_NEW',
-          `New Prediction Poll: ${sportName} ${catName}`,
-          `New prediction poll is available: ${sportName} ${catName} – ${bA.code} vs ${bB.code}, ${deadline.closingDisplay.split(',')[0]}, ${match.timeSlot}. Predictions close at ${deadline.closingDisplay.split(',')[1]?.trim() || deadline.closingDisplay}.`,
+          `New Prediction Poll: ${sportName} (${catName})`,
+          `New prediction poll is live: ${sportName} (${catName}) – ${contendersText}, scheduled for ${match.scheduledDate} (${match.timeSlot}). Predictions close at ${deadline.closingDisplay}.`,
           '/polls',
           newPoll.id,
           'poll',
@@ -609,15 +655,23 @@ function syncTournamentEntities(
       const hasPriorSchedule = Boolean(existingPoll.matchDate && existingPoll.session);
       const dateChanged = hasPriorSchedule && existingPoll.matchDate !== match.scheduledDate;
       const sessionChanged = hasPriorSchedule && existingPoll.session !== match.timeSlot;
+      const closingChanged = Boolean(existingPoll.closesAt && existingPoll.closesAt !== deadline.closesAt);
+      const openingChanged = Boolean(existingPoll.opensAt && existingPoll.opensAt !== deadline.opensAt);
+      const cohortsChanged = JSON.stringify(existingPoll.eligibleBatches || []) !== JSON.stringify(eligibleBatches);
+      const statusReopened = existingPoll.status === 'CLOSED' && computedStatus === 'OPEN';
+
+      const isMeaningfulChange = dateChanged || sessionChanged || closingChanged || openingChanged || cohortsChanged || statusReopened;
 
       const updates: Partial<Poll> = {
-        title: `${sportName} Prediction: ${bA.code} vs ${bB.code}`,
-        description: `Predict the winner for ${sportName} (${catName}) between ${bA.code} and ${bB.code} scheduled for ${match.scheduledDate} (${match.timeSlot}).`,
-        eligibleBatches: [bA.id, bB.id],
+        title: pollTitle,
+        description: pollDesc,
+        eligibleBatches,
         sport: sportName,
         category: catName,
         matchDate: match.scheduledDate,
         session: match.timeSlot,
+        opensAt: deadline.opensAt,
+        openingDisplay: deadline.openingDisplay,
         closesAt: deadline.closesAt,
         closingDisplay: deadline.closingDisplay,
         isFlagged: deadline.isAmbiguous,
@@ -626,19 +680,17 @@ function syncTournamentEntities(
 
       db.update('polls', existingPoll.id, updates);
 
-      if (dateChanged || sessionChanged) {
-        if (computedStatus === 'OPEN') {
-          const notif = createNotification(
-            'SCHEDULE_CHANGE',
-            `Schedule Update: ${sportName} Prediction Poll`,
-            `${sportName} (${catName}) between ${bA.code} and ${bB.code} is scheduled for ${match.scheduledDate} (${match.timeSlot}). Predictions now close at ${deadline.closingDisplay}.`,
-            '/polls',
-            existingPoll.id,
-            'poll',
-            `poll-resched-${match.id}-${match.scheduledDate}-${match.timeSlot}`
-          );
-          if (notif) notificationsCreated++;
-        }
+      if (isMeaningfulChange && (computedStatus === 'OPEN' || computedStatus === 'UPCOMING')) {
+        const notif = createNotification(
+          'POLL_UPDATED',
+          `Prediction Poll Update: ${sportName} (${catName})`,
+          `${sportName} (${catName}) prediction poll updated. Contenders: ${contendersText}. Scheduled for ${match.scheduledDate || 'TBD'} (${match.timeSlot || 'Session TBD'}). Predictions close: ${deadline.closingDisplay}.`,
+          '/polls',
+          existingPoll.id,
+          'poll',
+          `poll-update-${existingPoll.id}-${match.scheduledDate}-${match.timeSlot}-${deadline.closesAt}-${computedStatus}`
+        );
+        if (notif) notificationsCreated++;
       }
     }
   }

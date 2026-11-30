@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import crypto from 'crypto';
 import { db } from '@/lib/db';
 import { checkRateLimit } from '@/lib/auth';
-import { isPollClosed } from '@/lib/polls/deadlines';
+import { isPollClosed, calculatePollDeadline } from '@/lib/polls/deadlines';
 
 export async function POST(req: NextRequest) {
   try {
@@ -25,18 +25,34 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Poll not found.' }, { status: 404 });
     }
 
-    // Check if the poll deadline has elapsed or match is completed
     const match = poll.matchId ? db.findById('matches', poll.matchId) : undefined;
-    if (isPollClosed({ ...poll, match })) {
+    const deadline = calculatePollDeadline(match?.scheduledDate || poll.matchDate, match?.timeSlot || poll.session);
+    const effectiveOpensAt = poll.opensAt || deadline.opensAt;
+    const effectiveClosesAt = poll.closesAt || deadline.closesAt;
+    const openingDisplay = poll.openingDisplay || deadline.openingDisplay;
+    const closingDisplay = poll.closingDisplay || deadline.closingDisplay;
+
+    const now = new Date();
+
+    // Check if poll has opened yet (36 hours before scheduled match)
+    if (now < new Date(effectiveOpensAt)) {
+      return NextResponse.json(
+        {
+          error: `Predictions have not opened yet. This prediction poll opens exactly 36 hours before the match (${openingDisplay}).`,
+        },
+        { status: 400 }
+      );
+    }
+
+    // Check if the poll deadline has elapsed or match is completed
+    if (isPollClosed({ ...poll, match, closesAt: effectiveClosesAt })) {
       if (poll.status !== 'CLOSED') {
-        db.update('polls', poll.id, { status: 'CLOSED', closedAt: new Date().toISOString() });
+        db.update('polls', poll.id, { status: 'CLOSED', closedAt: now.toISOString() });
         await db.saveToRemote().catch(() => {});
       }
       return NextResponse.json(
         {
-          error: `Prediction deadline has passed. Predictions for this match closed at ${
-            poll.closingDisplay || 'the designated deadline'
-          }.`,
+          error: `Prediction deadline has passed. Predictions for this match closed at ${closingDisplay}.`,
         },
         { status: 400 }
       );

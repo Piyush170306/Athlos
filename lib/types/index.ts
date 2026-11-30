@@ -2,7 +2,7 @@ export type SeasonStatus = 'draft' | 'active' | 'archived';
 export type MatchStatus = 'UPCOMING' | 'COMPLETED' | 'CANCELLED';
 export type ImportStatus = 'STAGED' | 'APPROVED' | 'REJECTED' | 'ROLLED_BACK';
 export type ImportOperation = 'INSERT' | 'UPDATE' | 'CONFLICT' | 'MISSING_FROM_SOURCE' | 'INVALID';
-export type PollStatus = 'OPEN' | 'CLOSED';
+export type PollStatus = 'OPEN' | 'CLOSED' | 'UPCOMING';
 
 export interface Season {
   id: string;
@@ -191,6 +191,8 @@ export interface Poll {
   category?: string;
   matchDate?: string;
   session?: string;
+  opensAt?: string;
+  openingDisplay?: string;
   closesAt?: string;
   closingDisplay?: string;
   openedAt?: string;

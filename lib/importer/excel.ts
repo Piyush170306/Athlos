@@ -21,11 +21,24 @@ export interface ParsedBatchScore {
   rowNumber: number;
 }
 
+export interface AthleticsEvent {
+  rowNumber: number;
+  eventName: string;
+  category: 'Boys' | 'Girls';
+  dateStr: string;
+  timeSlot: string;
+  contendersRaw: string;
+  status: 'UPCOMING' | 'COMPLETED' | 'CANCELLED';
+  winnerCode?: string;
+  rawScore?: string;
+}
+
 export interface ParsedWorkbookResult {
   sheetName: string;
   matches: ParsedRawRow[];
   officialScores: Record<string, number>; // batchCode -> total points (Row 89 / Total Row)
   sportBreakdowns: Record<string, Record<string, number>>; // batchCode -> sportSlug -> points
+  athleticsEvents: AthleticsEvent[];
   warnings: string[];
 }
 
@@ -143,6 +156,7 @@ export function parseExcelWorkbook(fileBuffer: Buffer, targetSheetName?: string)
 
   // 3. Parse Batch Scores Table and Raw Scores Table
   const matches: ParsedRawRow[] = [];
+  const athleticsEvents: AthleticsEvent[] = [];
   let currentSport = '';
   let currentFormat = '';
   let currentTimeSlot = '';
@@ -212,14 +226,68 @@ export function parseExcelWorkbook(fileBuffer: Buffer, targetSheetName?: string)
       ? effectiveSport.toLowerCase().replace(/[^a-z0-9]/g, '-')
       : 'general';
 
-    // Parse contenders and winner if contenders cell exists
+    // Parse contenders and winner if contenders cell exists, or handle multi-cohort Athletics events
     let batchACode: string | undefined;
     let batchBCode: string | undefined;
     let winnerCode: string | undefined;
     let rawScore: string | undefined;
     let contendersRaw = '';
 
-    if (cellContenders && String(cellContenders).trim()) {
+    const isAthletics = (currentSport || '').toLowerCase().includes('athletics');
+
+    if (isAthletics && cellFormat && String(cellFormat).trim()) {
+      const eventName = String(cellFormat).trim();
+      const finalFormat = eventName.toLowerCase().includes('girl') ? 'Girls' : 'Boys';
+      contendersRaw = cellContenders && String(cellContenders).trim()
+        ? String(cellContenders).trim()
+        : 'IPM06 vs IPM07 vs IPM08';
+
+      // Default participating cohorts
+      batchACode = 'IPM06';
+      batchBCode = 'IPM07';
+
+      winnerCode = cellWinner ? String(cellWinner).trim().toUpperCase() : undefined;
+      if (winnerCode && !winnerCode.startsWith('IPM') && winnerCode !== 'DRAW') {
+        const foundWinner = winnerCode.match(/IPM\d+/i);
+        winnerCode = foundWinner ? foundWinner[0].toUpperCase() : undefined;
+      }
+
+      rawScore = cellScore ? String(cellScore).trim() : undefined;
+      let status: 'UPCOMING' | 'COMPLETED' | 'CANCELLED' = 'UPCOMING';
+      if (winnerCode || (rawScore && rawScore !== '0' && rawScore !== 'undefined')) {
+        status = 'COMPLETED';
+      }
+
+      const matchDateStr = currentDateStr || '2026-12-23';
+      const matchSlot = currentTimeSlot || 'Evening';
+
+      matches.push({
+        rowNumber: rowNum,
+        dateStr: matchDateStr,
+        sportName: 'Athletics',
+        formatName: eventName,
+        timeSlot: matchSlot,
+        contendersRaw,
+        batchACode,
+        batchBCode,
+        rawScore,
+        winnerCode,
+        status,
+        sourceKey: `row-${rowNum}-athletics-${eventName}`.toLowerCase().replace(/[^a-z0-9]/g, '-'),
+      });
+
+      athleticsEvents.push({
+        rowNumber: rowNum,
+        eventName,
+        category: finalFormat,
+        dateStr: matchDateStr,
+        timeSlot: matchSlot,
+        contendersRaw,
+        status,
+        winnerCode,
+        rawScore,
+      });
+    } else if (cellContenders && String(cellContenders).trim()) {
       contendersRaw = String(cellContenders).trim();
 
       // Parse batches from contenders (e.g. "IPM07 vs IPM06" or "IPM08 vs. IPM07")
@@ -333,6 +401,7 @@ export function parseExcelWorkbook(fileBuffer: Buffer, targetSheetName?: string)
     matches,
     officialScores,
     sportBreakdowns,
+    athleticsEvents,
     warnings,
   };
 }

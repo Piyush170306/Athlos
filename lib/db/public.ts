@@ -125,11 +125,15 @@ export function getPublicPolls(seasonId: string, options?: { todayOnly?: boolean
 
     const match = matches.find((m) => m.id === poll.matchId);
     const sport = match ? sports.find((s) => s.id === match.sportId) : null;
+    const isAthletics = sport?.slug === 'athletics' || (sport?.name || '').toLowerCase().includes('athletics');
+
     const deadline = calculatePollDeadline(match?.scheduledDate || poll.matchDate, match?.timeSlot || poll.session);
+    const effectiveOpensAt = poll.opensAt || deadline.opensAt;
+    const effectiveOpeningDisplay = poll.openingDisplay || deadline.openingDisplay;
     const effectiveClosesAt = poll.closesAt || deadline.closesAt;
     const effectiveClosingDisplay = poll.closingDisplay || deadline.closingDisplay;
 
-    // Check deadline closure
+    // Check deadline closure and upcoming status
     let isClosed = poll.status === 'CLOSED';
     if (!isClosed && match && (match.status === 'COMPLETED' || match.status === 'CANCELLED')) {
       isClosed = true;
@@ -140,11 +144,26 @@ export function getPublicPolls(seasonId: string, options?: { todayOnly?: boolean
       }
     }
 
+    const isUpcoming = !isClosed && effectiveOpensAt && now < new Date(effectiveOpensAt);
+    const computedStatus: 'OPEN' | 'UPCOMING' | 'CLOSED' = isClosed ? 'CLOSED' : (isUpcoming ? 'UPCOMING' : 'OPEN');
+
     // Single Source of Truth: derive contenders directly from authoritative match
-    const bA = match && match.batchAId ? batches.find((b) => b.id === match.batchAId) : null;
-    const bB = match && match.batchBId ? batches.find((b) => b.id === match.batchBId) : null;
-    const authoritativeBatches = bA && bB ? [bA.id, bB.id] : (poll.eligibleBatches || []);
-    const authoritativeTitle = sport && bA && bB ? `${sport.name} Prediction: ${bA.code} vs ${bB.code}` : poll.title;
+    let authoritativeBatches: string[] = [];
+    let authoritativeTitle = poll.title;
+
+    if (isAthletics) {
+      const b06 = batches.find((b) => b.code === 'IPM06');
+      const b07 = batches.find((b) => b.code === 'IPM07');
+      const b08 = batches.find((b) => b.code === 'IPM08');
+      authoritativeBatches = [b06?.id, b07?.id, b08?.id].filter(Boolean) as string[];
+      const eventName = match?.structuredResult?.eventName || match?.rawScore || '';
+      authoritativeTitle = `Athletics: ${eventName || 'Track & Field'}`;
+    } else {
+      const bA = match && match.batchAId ? batches.find((b) => b.id === match.batchAId) : null;
+      const bB = match && match.batchBId ? batches.find((b) => b.id === match.batchBId) : null;
+      authoritativeBatches = bA && bB ? [bA.id, bB.id] : (poll.eligibleBatches || []);
+      authoritativeTitle = sport && bA && bB ? `${sport.name} Prediction: ${bA.code} vs ${bB.code}` : poll.title;
+    }
 
     const batchOptions = authoritativeBatches.map((batchId) => {
       const batch = batches.find((b) => b.id === batchId);
@@ -162,9 +181,11 @@ export function getPublicPolls(seasonId: string, options?: { todayOnly?: boolean
       ...poll,
       title: authoritativeTitle,
       eligibleBatches: authoritativeBatches,
+      opensAt: effectiveOpensAt,
+      openingDisplay: effectiveOpeningDisplay,
       closesAt: effectiveClosesAt,
       closingDisplay: effectiveClosingDisplay,
-      status: (isClosed ? 'CLOSED' : 'OPEN') as 'OPEN' | 'CLOSED',
+      status: computedStatus,
       match,
       sport,
       totalVotes,
@@ -172,11 +193,13 @@ export function getPublicPolls(seasonId: string, options?: { todayOnly?: boolean
     };
   });
 
-  // Sort: upcoming open matches first by scheduledDate ASC, then timeSlot (Morning first)
+  // Sort: OPEN polls first, then UPCOMING, then CLOSED; secondary sort by scheduledDate ASC, then timeSlot
+  const statusWeight = (s: string) => (s === 'OPEN' ? 0 : s === 'UPCOMING' ? 1 : 2);
   results.sort((a, b) => {
-    if (a.status !== b.status) {
-      return a.status === 'OPEN' ? -1 : 1;
-    }
+    const wA = statusWeight(a.status);
+    const wB = statusWeight(b.status);
+    if (wA !== wB) return wA - wB;
+
     const dateA = a.match?.scheduledDate || a.matchDate || '9999-99-99';
     const dateB = b.match?.scheduledDate || b.matchDate || '9999-99-99';
     if (dateA !== dateB) return dateA.localeCompare(dateB);

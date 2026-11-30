@@ -13,6 +13,7 @@ export default async function PollsPage() {
   const activeSeason = getActiveSeason();
   const allPolls = getPublicPolls(activeSeason.id);
   const openPolls = allPolls.filter((p) => p.status === 'OPEN' && (!p.match || p.match.status === 'UPCOMING'));
+  const upcomingPolls = allPolls.filter((p) => p.status === 'UPCOMING' && (!p.match || p.match.status === 'UPCOMING'));
   const closedPolls = allPolls.filter((p) => p.status === 'CLOSED' || (p.match && p.match.status === 'COMPLETED'));
 
   return (
@@ -116,6 +117,81 @@ export default async function PollsPage() {
           </div>
         )}
       </div>
+
+      {/* Upcoming Polls Section (Opens 36h before match) */}
+      {upcomingPolls.length > 0 && (
+        <div className="space-y-4 pt-6 border-t border-surfaceBorder">
+          <div className="flex items-center justify-between">
+            <h2 className="text-xl font-black uppercase tracking-wider text-white flex items-center space-x-2">
+              <span className="w-2.5 h-2.5 rounded-full bg-sky-400"></span>
+              <span>Upcoming Prediction Polls ({upcomingPolls.length})</span>
+            </h2>
+            <span className="text-xs text-sky-400/90 font-mono font-semibold">
+              Opens 36 Hours Before Match
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {upcomingPolls.map((poll) => (
+              <div
+                key={poll.id}
+                className="esports-card rounded-2xl p-6 border-sky-500/30 bg-surface/90 flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex items-center justify-between text-xs text-slate-400 mb-2">
+                    <span className="font-bold text-sky-400 uppercase tracking-wider text-[10px] px-2 py-0.5 rounded bg-sky-950/60 border border-sky-800">
+                      Scheduled Match Derby
+                    </span>
+                    <span className="font-semibold text-slate-400 font-mono text-[11px]">
+                      {poll.matchDate || 'Date TBD'} • {poll.session || 'Slot TBD'}
+                    </span>
+                  </div>
+
+                  <h3 className="text-lg font-bold text-white mb-2 leading-snug">
+                    {poll.title}
+                  </h3>
+
+                  {/* 36h Opening Badge */}
+                  <div className="flex items-center space-x-1.5 text-[11px] text-sky-300 font-mono bg-sky-950/40 border border-sky-800/60 px-2.5 py-1 rounded-lg mb-2">
+                    <Clock className="w-3.5 h-3.5 text-sky-400 shrink-0" />
+                    <span>Opens 36h before match: <strong className="text-white">{poll.openingDisplay || 'TBD'}</strong></span>
+                  </div>
+
+                  {/* Closing Deadline */}
+                  <div className="flex items-center space-x-1.5 text-[11px] text-slate-400 font-mono bg-black/40 border border-surfaceBorder px-2.5 py-1 rounded-lg mb-4">
+                    <Clock className="w-3.5 h-3.5 text-slate-500 shrink-0" />
+                    <span>Predictions close: <strong className="text-slate-300">{poll.closingDisplay || 'Scheduled deadline'}</strong></span>
+                  </div>
+
+                  {/* Cohorts participating */}
+                  <div className="space-y-2 mb-4">
+                    <span className="text-[10px] font-mono uppercase tracking-wider text-slate-400 block">
+                      Participating Batches
+                    </span>
+                    <div className="flex flex-wrap gap-2">
+                      {poll.options.map((opt) => (
+                        <span
+                          key={opt.batchId}
+                          className="px-3 py-1 rounded-lg text-xs font-mono font-bold uppercase bg-surfaceLight text-white border border-surfaceBorder"
+                        >
+                          {opt.batch?.code}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+
+                {/* Locked / Upcoming Status Banner */}
+                <div className="pt-4 border-t border-surfaceBorder/80">
+                  <div className="w-full py-2.5 px-4 rounded-xl bg-sky-950/40 border border-sky-900/50 text-center text-xs font-bold text-sky-300 font-mono">
+                    Voting opens at {poll.openingDisplay?.split(',')[1]?.trim() || poll.openingDisplay || 'designated time'} (36h before match)
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
 
       {/* Closed Polls History */}
       {closedPolls.length > 0 && (

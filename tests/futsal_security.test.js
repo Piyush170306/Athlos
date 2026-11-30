@@ -30,13 +30,13 @@ test('Futsal Fixtures: Exactly 3 Boys and 3 Girls fixtures for 2026-27 matching 
   });
 });
 
-test('Tournament Schedule: All 72 official 2026-27 fixtures scheduled in December 2026 with 1-to-1 sheet mapping', () => {
+test('Tournament Schedule: All 82 official 2026-27 fixtures scheduled in December 2026 with 1-to-1 sheet mapping', () => {
   const db = JSON.parse(fs.readFileSync('data/athlos_wob.json', 'utf8'));
   const matches2026 = db.matches.filter(m => m.seasonId === 'season-2026-27');
 
-  assert.strictEqual(matches2026.length, 72, 'Must have exactly 72 official fixtures');
+  assert.strictEqual(matches2026.length, 82, 'Must have exactly 82 official fixtures (72 dual matches + 10 Athletics events)');
 
-  // Check no April dates (2026-04-12) or other mistaken dates
+  // Check no April dates (2026-04-12) or other mistaken dates; all must be in December 2026
   matches2026.forEach(m => {
     assert.ok(
       m.scheduledDate.startsWith('2026-12-'),
@@ -44,9 +44,39 @@ test('Tournament Schedule: All 72 official 2026-27 fixtures scheduled in Decembe
     );
   });
 
-  // Verify unique IDs for all 72 fixtures
+  // Verify unique IDs for all 82 fixtures
   const ids = new Set(matches2026.map(m => m.id));
-  assert.strictEqual(ids.size, 72, 'All 72 match IDs must be strictly unique');
+  assert.strictEqual(ids.size, 82, 'All 82 match IDs must be strictly unique');
+
+  // Verify Box Cricket dates (Row 66-68 -> 2026-12-13 Afternoon)
+  const boxMatches = matches2026.filter(m => m.sportId === 'sport-box-cricket');
+  assert.strictEqual(boxMatches.length, 3, 'Must have 3 Box Cricket matches');
+  boxMatches.forEach(m => {
+    assert.strictEqual(m.scheduledDate, '2026-12-13');
+    assert.strictEqual(m.timeSlot, 'Afternoon');
+  });
+
+  // Verify Badminton Girls dates (Row 30 -> 2026-12-08, Row 31-32 -> 2026-12-14 Morning)
+  const badmGirls = matches2026.filter(m => m.sportId === 'sport-badminton' && m.categoryId === 'cat-girls');
+  assert.strictEqual(badmGirls.length, 3, 'Must have 3 Badminton Girls matches');
+  assert.strictEqual(badmGirls.find(m => m.id.endsWith('-30'))?.scheduledDate, '2026-12-08');
+  assert.strictEqual(badmGirls.find(m => m.id.endsWith('-31'))?.scheduledDate, '2026-12-14');
+  assert.strictEqual(badmGirls.find(m => m.id.endsWith('-32'))?.scheduledDate, '2026-12-14');
+
+  // Verify Football Boys dates (Row 69 -> 2026-12-11, Row 70 -> 2026-12-15, Row 71 -> 2026-12-22 Evening)
+  const footBoys = matches2026.filter(m => m.sportId === 'sport-football' && m.categoryId === 'cat-boys');
+  assert.strictEqual(footBoys.length, 3, 'Must have 3 Football Boys matches');
+  assert.strictEqual(footBoys.find(m => m.id.endsWith('-69'))?.scheduledDate, '2026-12-11');
+  assert.strictEqual(footBoys.find(m => m.id.endsWith('-70'))?.scheduledDate, '2026-12-15');
+  assert.strictEqual(footBoys.find(m => m.id.endsWith('-71'))?.scheduledDate, '2026-12-22');
+
+  // Verify Athletics events (Rows 77-86: 10 events on 2026-12-23 Evening)
+  const athMatches = matches2026.filter(m => m.sportId === 'sport-athletics');
+  assert.strictEqual(athMatches.length, 10, 'Must have 10 Athletics events');
+  athMatches.forEach(m => {
+    assert.strictEqual(m.scheduledDate, '2026-12-23');
+    assert.strictEqual(m.timeSlot, 'Evening');
+  });
 });
 
 test('Admin Security: Password is securely hashed, Athlos@2026 authenticates, plain text fallbacks removed', async () => {

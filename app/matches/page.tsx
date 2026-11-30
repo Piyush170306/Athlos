@@ -239,33 +239,49 @@ export default function MatchesPage() {
 
                   {/* Category (Strictly Boys or Girls) */}
                   <div className="text-xs text-slate-400 font-semibold mb-3">
-                    {m.category?.name || 'Boys'}
+                    {m.sport?.slug === 'athletics'
+                      ? ((m as any).structuredResult?.eventName || m.category?.name || 'Athletics')
+                      : (m.category?.name || 'Boys')}
                   </div>
 
                   {/* Versus Box */}
-                  <div className="bg-[#0e1424] rounded-xl p-3 border border-surfaceBorder/80 flex items-center justify-between">
-                    <div className="text-left">
-                      <span className="text-lg font-black text-white">
-                        {m.batchA?.code || 'TBD'}
-                      </span>
+                  {m.sport?.slug === 'athletics' ? (
+                    <div className="bg-[#0e1424] rounded-xl p-3 border border-surfaceBorder/80 flex items-center justify-between">
+                      <div className="text-left">
+                        <span className="text-[10px] font-mono uppercase text-slate-400 block mb-0.5">Discipline</span>
+                        <span className="text-sm font-black text-amber-300">
+                          {(m as any).structuredResult?.eventName || m.rawScore || 'Track & Field'}
+                        </span>
+                      </div>
+                      <div className="text-right">
+                        <span className="text-xs font-mono font-bold text-sky-400">IPM06 • IPM07 • IPM08</span>
+                      </div>
                     </div>
+                  ) : (
+                    <div className="bg-[#0e1424] rounded-xl p-3 border border-surfaceBorder/80 flex items-center justify-between">
+                      <div className="text-left">
+                        <span className="text-lg font-black text-white">
+                          {m.batchA?.code || 'TBD'}
+                        </span>
+                      </div>
 
-                    <div className="text-center px-2">
-                      {isCompleted ? (
-                        <div className="font-mono font-black text-sm text-amber-300">
-                          {m.rawScore || 'Final'}
-                        </div>
-                      ) : (
-                        <span className="text-xs font-bold text-slate-500 uppercase px-2 py-0.5 rounded bg-black/40">VS</span>
-                      )}
-                    </div>
+                      <div className="text-center px-2">
+                        {isCompleted ? (
+                          <div className="font-mono font-black text-sm text-amber-300">
+                            {m.rawScore || 'Final'}
+                          </div>
+                        ) : (
+                          <span className="text-xs font-bold text-slate-500 uppercase px-2 py-0.5 rounded bg-black/40">VS</span>
+                        )}
+                      </div>
 
-                    <div className="text-right">
-                      <span className="text-lg font-black text-white">
-                        {m.batchB?.code || 'TBD'}
-                      </span>
+                      <div className="text-right">
+                        <span className="text-lg font-black text-white">
+                          {m.batchB?.code || 'TBD'}
+                        </span>
+                      </div>
                     </div>
-                  </div>
+                  )}
                 </div>
 
                 {/* Footer Status */}
@@ -315,16 +331,27 @@ export default function MatchesPage() {
             </div>
 
             <div className="bg-[#0e1424] p-4 rounded-xl border border-surfaceBorder text-center space-y-2">
-              <div className="flex items-center justify-around">
-                <span className="text-2xl font-black text-white">
-                  {selectedMatchModal.batchA?.code || 'TBD'}
-                </span>
-                <span className="text-xs font-black text-amber-400/80 uppercase px-2 py-0.5 rounded bg-black/40">VS</span>
-                <span className="text-2xl font-black text-white">
-                  {selectedMatchModal.batchB?.code || 'TBD'}
-                </span>
-              </div>
-              {selectedMatchModal.rawScore && (
+              {selectedMatchModal.sport?.slug === 'athletics' ? (
+                <div className="space-y-1">
+                  <div className="text-sm font-black text-amber-300 font-spartan uppercase tracking-wide">
+                    {(selectedMatchModal as any).structuredResult?.eventName || selectedMatchModal.rawScore || 'Track & Field Discipline'}
+                  </div>
+                  <div className="text-xs font-mono font-bold text-sky-400">
+                    IPM06 vs IPM07 vs IPM08 (All Batches Competing)
+                  </div>
+                </div>
+              ) : (
+                <div className="flex items-center justify-around">
+                  <span className="text-2xl font-black text-white">
+                    {selectedMatchModal.batchA?.code || 'TBD'}
+                  </span>
+                  <span className="text-xs font-black text-amber-400/80 uppercase px-2 py-0.5 rounded bg-black/40">VS</span>
+                  <span className="text-2xl font-black text-white">
+                    {selectedMatchModal.batchB?.code || 'TBD'}
+                  </span>
+                </div>
+              )}
+              {selectedMatchModal.rawScore && selectedMatchModal.sport?.slug !== 'athletics' && (
                 <div className="pt-2 border-t border-surfaceBorder text-amber-300 font-mono font-black text-base">
                   Approved Score: {selectedMatchModal.rawScore}
                 </div>

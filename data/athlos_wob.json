@@ -3666,8 +3666,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-3-basketball-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-4",
@@ -3681,8 +3685,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-4-basketball-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-5",
@@ -3696,8 +3704,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-5-basketball-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-6",
@@ -3711,8 +3723,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-6-basketball-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-7",
@@ -3726,8 +3742,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-7-basketball-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-8",
@@ -3741,8 +3761,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-8-basketball-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-9",
@@ -3756,8 +3780,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-9-futsal-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-10",
@@ -3771,8 +3799,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-10-futsal-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-11",
@@ -3786,8 +3818,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-11-futsal-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-12",
@@ -3801,8 +3837,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-12-futsal-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-13",
@@ -3816,8 +3856,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-13-futsal-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-14",
@@ -3825,14 +3869,18 @@
       "sportId": "sport-futsal",
       "categoryId": "cat-girls",
       "batchAId": "batch-ipm06",
-      "batchBId": "batch-ipm08",
+      "batchBId": "batch-ipm07",
       "scheduledDate": "2026-12-04",
       "timeSlot": "Morning",
       "status": "UPCOMING",
-      "sourceRowKey": "row-14-futsal-ipm06-vs-ipm08",
+      "sourceRowKey": "row-14-futsal-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-15",
@@ -3846,8 +3894,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-15-dodgeball-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-16",
@@ -3861,8 +3913,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-16-dodgeball-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-17",
@@ -3876,8 +3932,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-17-dodgeball-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-18",
@@ -3891,8 +3951,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-18-throwball-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-19",
@@ -3906,8 +3970,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-19-throwball-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-20",
@@ -3921,8 +3989,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-20-throwball-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-21",
@@ -3936,8 +4008,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-21-kho-kho-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-22",
@@ -3951,8 +4027,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-22-kho-kho-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-23",
@@ -3966,8 +4046,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-23-kho-kho-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-24",
@@ -3981,8 +4065,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-24-kho-kho-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-25",
@@ -3996,8 +4084,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-25-kho-kho-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-26",
@@ -4011,8 +4103,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-26-kho-kho-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-27",
@@ -4026,8 +4122,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-27-badminton-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-28",
@@ -4041,8 +4141,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-28-badminton-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-29",
@@ -4056,8 +4160,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-29-badminton-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-30",
@@ -4071,8 +4179,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-30-badminton-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-31",
@@ -4086,8 +4198,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-31-badminton-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-32",
@@ -4101,8 +4217,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-32-badminton-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-33",
@@ -4116,8 +4236,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-33-tug-of-war-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-34",
@@ -4131,8 +4255,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-34-tug-of-war-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-35",
@@ -4146,8 +4274,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-35-tug-of-war-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-36",
@@ -4161,8 +4293,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-36-tug-of-war-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-37",
@@ -4176,8 +4312,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-37-tug-of-war-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-38",
@@ -4191,8 +4331,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-38-tug-of-war-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-39",
@@ -4206,8 +4350,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-39-chess-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-40",
@@ -4221,8 +4369,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-40-chess-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-41",
@@ -4236,8 +4388,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-41-chess-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-42",
@@ -4251,8 +4407,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-42-chess-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-43",
@@ -4266,8 +4426,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-43-chess-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-44",
@@ -4281,8 +4445,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-44-chess-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-45",
@@ -4296,8 +4464,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-45-carrom-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-46",
@@ -4311,8 +4483,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-46-carrom-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-47",
@@ -4326,8 +4502,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-47-carrom-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-48",
@@ -4341,8 +4521,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-48-carrom-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-49",
@@ -4356,8 +4540,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-49-carrom-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-50",
@@ -4371,8 +4559,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-50-carrom-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-51",
@@ -4386,8 +4578,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-51-table-tennis-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-52",
@@ -4401,8 +4597,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-52-table-tennis-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-53",
@@ -4416,8 +4616,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-53-table-tennis-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-54",
@@ -4431,8 +4635,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-54-table-tennis-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-55",
@@ -4446,8 +4654,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-55-table-tennis-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-56",
@@ -4461,8 +4673,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-56-table-tennis-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-57",
@@ -4476,8 +4692,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-57-tennis-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-58",
@@ -4491,8 +4711,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-58-tennis-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-59",
@@ -4506,8 +4730,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-59-tennis-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-60",
@@ -4521,8 +4749,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-60-tennis-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-61",
@@ -4536,8 +4768,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-61-tennis-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-62",
@@ -4551,8 +4787,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-62-tennis-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-63",
@@ -4566,8 +4806,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-63-cricket-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-64",
@@ -4581,8 +4825,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-64-cricket-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-65",
@@ -4596,8 +4844,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-65-cricket-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-66",
@@ -4611,8 +4863,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-66-box-cricket-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls\n8V8",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-67",
@@ -4626,8 +4882,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-67-box-cricket-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls\n8V8",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-68",
@@ -4641,8 +4901,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-68-box-cricket-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Girls\n8V8",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-69",
@@ -4656,8 +4920,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-69-football-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-70",
@@ -4671,8 +4939,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-70-football-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-71",
@@ -4686,8 +4958,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-71-football-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Boys",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-72",
@@ -4701,8 +4977,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-72-volleyball-ipm07-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Mixed",
+        "contendersRaw": "IPM07 vs IPM08"
+      }
     },
     {
       "id": "match-season-2026-27-73",
@@ -4716,8 +4996,12 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-73-volleyball-ipm06-vs-ipm07",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Mixed",
+        "contendersRaw": "IPM06 vs IPM07"
+      }
     },
     {
       "id": "match-season-2026-27-74",
@@ -4731,8 +5015,202 @@
       "status": "UPCOMING",
       "sourceRowKey": "row-74-volleyball-ipm06-vs-ipm08",
       "createdAt": "2026-11-27T10:45:19.303Z",
-      "updatedAt": "2026-11-30T05:19:14.932Z",
-      "isFlagged": false
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "isFlagged": false,
+      "structuredResult": {
+        "eventName": "Mixed",
+        "contendersRaw": "IPM06 vs IPM08"
+      }
+    },
+    {
+      "id": "match-season-2026-27-77",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-athletics",
+      "categoryId": "cat-boys",
+      "batchAId": "batch-ipm06",
+      "batchBId": "batch-ipm07",
+      "scheduledDate": "2026-12-23",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "structuredResult": {
+        "eventName": "100M Boys",
+        "contendersRaw": "IPM06 vs IPM07 vs IPM08"
+      },
+      "sourceRowKey": "row-77-athletics-ipm06-vs-ipm07-vs-ipm08",
+      "isFlagged": false,
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "match-season-2026-27-78",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-athletics",
+      "categoryId": "cat-girls",
+      "batchAId": "batch-ipm06",
+      "batchBId": "batch-ipm07",
+      "scheduledDate": "2026-12-23",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "structuredResult": {
+        "eventName": "100M Girls",
+        "contendersRaw": "IPM06 vs IPM07 vs IPM08"
+      },
+      "sourceRowKey": "row-78-athletics-ipm06-vs-ipm07-vs-ipm08",
+      "isFlagged": false,
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "match-season-2026-27-79",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-athletics",
+      "categoryId": "cat-boys",
+      "batchAId": "batch-ipm06",
+      "batchBId": "batch-ipm07",
+      "scheduledDate": "2026-12-23",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "structuredResult": {
+        "eventName": "200M Boys",
+        "contendersRaw": "IPM06 vs IPM07 vs IPM08"
+      },
+      "sourceRowKey": "row-79-athletics-ipm06-vs-ipm07-vs-ipm08",
+      "isFlagged": false,
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "match-season-2026-27-80",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-athletics",
+      "categoryId": "cat-girls",
+      "batchAId": "batch-ipm06",
+      "batchBId": "batch-ipm07",
+      "scheduledDate": "2026-12-23",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "structuredResult": {
+        "eventName": "200M Girls",
+        "contendersRaw": "IPM06 vs IPM07 vs IPM08"
+      },
+      "sourceRowKey": "row-80-athletics-ipm06-vs-ipm07-vs-ipm08",
+      "isFlagged": false,
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "match-season-2026-27-81",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-athletics",
+      "categoryId": "cat-boys",
+      "batchAId": "batch-ipm06",
+      "batchBId": "batch-ipm07",
+      "scheduledDate": "2026-12-23",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "structuredResult": {
+        "eventName": "400M Boys",
+        "contendersRaw": "IPM06 vs IPM07 vs IPM08"
+      },
+      "sourceRowKey": "row-81-athletics-ipm06-vs-ipm07-vs-ipm08",
+      "isFlagged": false,
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "match-season-2026-27-82",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-athletics",
+      "categoryId": "cat-girls",
+      "batchAId": "batch-ipm06",
+      "batchBId": "batch-ipm07",
+      "scheduledDate": "2026-12-23",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "structuredResult": {
+        "eventName": "400M Girls",
+        "contendersRaw": "IPM06 vs IPM07 vs IPM08"
+      },
+      "sourceRowKey": "row-82-athletics-ipm06-vs-ipm07-vs-ipm08",
+      "isFlagged": false,
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "match-season-2026-27-83",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-athletics",
+      "categoryId": "cat-boys",
+      "batchAId": "batch-ipm06",
+      "batchBId": "batch-ipm07",
+      "scheduledDate": "2026-12-23",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "structuredResult": {
+        "eventName": "800M Boys",
+        "contendersRaw": "IPM06 vs IPM07 vs IPM08"
+      },
+      "sourceRowKey": "row-83-athletics-ipm06-vs-ipm07-vs-ipm08",
+      "isFlagged": false,
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "match-season-2026-27-84",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-athletics",
+      "categoryId": "cat-boys",
+      "batchAId": "batch-ipm06",
+      "batchBId": "batch-ipm07",
+      "scheduledDate": "2026-12-23",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "structuredResult": {
+        "eventName": "1500M Boys",
+        "contendersRaw": "IPM06 vs IPM07 vs IPM08"
+      },
+      "sourceRowKey": "row-84-athletics-ipm06-vs-ipm07-vs-ipm08",
+      "isFlagged": false,
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "match-season-2026-27-85",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-athletics",
+      "categoryId": "cat-boys",
+      "batchAId": "batch-ipm06",
+      "batchBId": "batch-ipm07",
+      "scheduledDate": "2026-12-23",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "structuredResult": {
+        "eventName": "4*100M Boys",
+        "contendersRaw": "IPM06 vs IPM07 vs IPM08"
+      },
+      "sourceRowKey": "row-85-athletics-ipm06-vs-ipm07-vs-ipm08",
+      "isFlagged": false,
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "match-season-2026-27-86",
+      "seasonId": "season-2026-27",
+      "sportId": "sport-athletics",
+      "categoryId": "cat-girls",
+      "batchAId": "batch-ipm06",
+      "batchBId": "batch-ipm07",
+      "scheduledDate": "2026-12-23",
+      "timeSlot": "Evening",
+      "status": "UPCOMING",
+      "structuredResult": {
+        "eventName": "4*100M Girls",
+        "contendersRaw": "IPM06 vs IPM07 vs IPM08"
+      },
+      "sourceRowKey": "row-86-athletics-ipm06-vs-ipm07-vs-ipm08",
+      "isFlagged": false,
+      "updatedAt": "2026-11-30T07:03:22.757Z",
+      "createdAt": "2026-11-30T07:03:22.757Z"
     }
   ],
   "official_batch_scores": [
@@ -4764,7 +5242,7 @@
       },
       "sourceSheet": "2026-27",
       "sourceRow": 87,
-      "lastApprovedAt": "2026-11-30T05:19:14.932Z",
+      "lastApprovedAt": "2026-11-30T07:03:22.757Z",
       "lastApprovedBy": "official_import"
     },
     {
@@ -4795,7 +5273,7 @@
       },
       "sourceSheet": "2026-27",
       "sourceRow": 87,
-      "lastApprovedAt": "2026-11-30T05:19:14.932Z",
+      "lastApprovedAt": "2026-11-30T07:03:22.757Z",
       "lastApprovedBy": "official_import"
     },
     {
@@ -4826,7 +5304,7 @@
       },
       "sourceSheet": "2026-27",
       "sourceRow": 87,
-      "lastApprovedAt": "2026-11-30T05:19:14.932Z",
+      "lastApprovedAt": "2026-11-30T07:03:22.757Z",
       "lastApprovedBy": "official_import"
     },
     {
@@ -5227,9 +5705,11 @@
       "matchDate": "2026-12-01",
       "session": "Evening",
       "closesAt": "2026-12-01T12:30:00.000Z",
-      "closingDisplay": "2026-12-01, 06:00 PM IST",
+      "closingDisplay": "1 Dec 2026, 6:00 PM IST",
       "sport": "Basketball",
-      "category": "Boys"
+      "category": "Boys",
+      "opensAt": "2026-11-30T00:30:00.000Z",
+      "openingDisplay": "30 Nov 2026, 6:00 AM IST"
     },
     {
       "id": "poll-2026-2",
@@ -5241,15 +5721,17 @@
         "batch-ipm06",
         "batch-ipm08"
       ],
-      "status": "OPEN",
+      "status": "UPCOMING",
       "createdAt": "2026-11-27T10:45:19.337Z",
       "expiresAt": "2026-12-25T23:59:59.000Z",
       "matchDate": "2026-12-02",
       "session": "Evening",
       "closesAt": "2026-12-02T12:30:00.000Z",
-      "closingDisplay": "2026-12-02, 06:00 PM IST",
+      "closingDisplay": "2 Dec 2026, 6:00 PM IST",
       "sport": "Basketball",
-      "category": "Boys"
+      "category": "Boys",
+      "opensAt": "2026-12-01T00:30:00.000Z",
+      "openingDisplay": "1 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-2026-3",
@@ -5261,15 +5743,17 @@
         "batch-ipm06",
         "batch-ipm07"
       ],
-      "status": "OPEN",
+      "status": "UPCOMING",
       "createdAt": "2026-11-27T10:45:19.337Z",
       "expiresAt": "2026-12-25T23:59:59.000Z",
       "matchDate": "2026-12-05",
       "session": "Evening",
       "closesAt": "2026-12-05T12:30:00.000Z",
-      "closingDisplay": "2026-12-05, 06:00 PM IST",
+      "closingDisplay": "5 Dec 2026, 6:00 PM IST",
       "sport": "Basketball",
-      "category": "Boys"
+      "category": "Boys",
+      "opensAt": "2026-12-04T00:30:00.000Z",
+      "openingDisplay": "4 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-2026-4",
@@ -5287,9 +5771,11 @@
       "matchDate": "2026-12-01",
       "session": "Evening",
       "closesAt": "2026-12-01T12:30:00.000Z",
-      "closingDisplay": "2026-12-01, 06:00 PM IST",
+      "closingDisplay": "1 Dec 2026, 6:00 PM IST",
       "sport": "Basketball",
-      "category": "Girls"
+      "category": "Girls",
+      "opensAt": "2026-11-30T00:30:00.000Z",
+      "openingDisplay": "30 Nov 2026, 6:00 AM IST"
     },
     {
       "id": "poll-2026-5",
@@ -5301,15 +5787,17 @@
         "batch-ipm06",
         "batch-ipm07"
       ],
-      "status": "OPEN",
+      "status": "UPCOMING",
       "createdAt": "2026-11-27T10:45:19.338Z",
       "expiresAt": "2026-12-25T23:59:59.000Z",
       "matchDate": "2026-12-02",
       "session": "Evening",
       "closesAt": "2026-12-02T12:30:00.000Z",
-      "closingDisplay": "2026-12-02, 06:00 PM IST",
+      "closingDisplay": "2 Dec 2026, 6:00 PM IST",
       "sport": "Basketball",
-      "category": "Girls"
+      "category": "Girls",
+      "opensAt": "2026-12-01T00:30:00.000Z",
+      "openingDisplay": "1 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-2026-6",
@@ -5321,15 +5809,17 @@
         "batch-ipm06",
         "batch-ipm08"
       ],
-      "status": "OPEN",
+      "status": "UPCOMING",
       "createdAt": "2026-11-27T10:45:19.338Z",
       "expiresAt": "2026-12-25T23:59:59.000Z",
       "matchDate": "2026-12-05",
       "session": "Evening",
       "closesAt": "2026-12-05T12:30:00.000Z",
-      "closingDisplay": "2026-12-05, 06:00 PM IST",
+      "closingDisplay": "5 Dec 2026, 6:00 PM IST",
       "sport": "Basketball",
-      "category": "Girls"
+      "category": "Girls",
+      "opensAt": "2026-12-04T00:30:00.000Z",
+      "openingDisplay": "4 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-9",
@@ -5346,9 +5836,11 @@
       "matchDate": "2026-12-02",
       "session": "Morning",
       "closesAt": "2026-12-02T00:30:00.000Z",
-      "closingDisplay": "2026-12-02, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "2 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-11-30T12:30:00.000Z",
+      "openingDisplay": "30 Nov 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-10",
@@ -5365,9 +5857,11 @@
       "matchDate": "2026-12-03",
       "session": "Morning",
       "closesAt": "2026-12-03T00:30:00.000Z",
-      "closingDisplay": "2026-12-03, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "3 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-01T12:30:00.000Z",
+      "openingDisplay": "1 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-11",
@@ -5384,9 +5878,11 @@
       "matchDate": "2026-12-04",
       "session": "Morning",
       "closesAt": "2026-12-04T00:30:00.000Z",
-      "closingDisplay": "2026-12-04, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "4 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-02T12:30:00.000Z",
+      "openingDisplay": "2 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-12",
@@ -5403,9 +5899,11 @@
       "matchDate": "2026-12-02",
       "session": "Morning",
       "closesAt": "2026-12-02T00:30:00.000Z",
-      "closingDisplay": "2026-12-02, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "2 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-11-30T12:30:00.000Z",
+      "openingDisplay": "30 Nov 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-13",
@@ -5422,28 +5920,32 @@
       "matchDate": "2026-12-03",
       "session": "Morning",
       "closesAt": "2026-12-03T00:30:00.000Z",
-      "closingDisplay": "2026-12-03, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "3 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-01T12:30:00.000Z",
+      "openingDisplay": "1 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-14",
       "matchId": "match-season-2026-27-14",
       "seasonId": "season-2026-27",
-      "title": "Futsal Prediction: IPM06 vs IPM08",
-      "description": "Predict the winner for Futsal (Girls) between IPM06 and IPM08 scheduled for 2026-12-04 (Morning).",
+      "title": "Futsal Prediction: IPM06 vs IPM07",
+      "description": "Predict the winner for Futsal (Girls) between IPM06 and IPM07 scheduled for 2026-12-04 (Morning).",
       "eligibleBatches": [
         "batch-ipm06",
-        "batch-ipm08"
+        "batch-ipm07"
       ],
       "sport": "Futsal",
       "category": "Girls",
       "matchDate": "2026-12-04",
       "session": "Morning",
       "closesAt": "2026-12-04T00:30:00.000Z",
-      "closingDisplay": "2026-12-04, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "4 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-02T12:30:00.000Z",
+      "openingDisplay": "2 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-15",
@@ -5460,9 +5962,11 @@
       "matchDate": "2026-12-03",
       "session": "Evening",
       "closesAt": "2026-12-03T12:30:00.000Z",
-      "closingDisplay": "2026-12-03, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "3 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-02T00:30:00.000Z",
+      "openingDisplay": "2 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-16",
@@ -5479,9 +5983,11 @@
       "matchDate": "2026-12-03",
       "session": "Evening",
       "closesAt": "2026-12-03T12:30:00.000Z",
-      "closingDisplay": "2026-12-03, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "3 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-02T00:30:00.000Z",
+      "openingDisplay": "2 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-17",
@@ -5498,9 +6004,11 @@
       "matchDate": "2026-12-03",
       "session": "Evening",
       "closesAt": "2026-12-03T12:30:00.000Z",
-      "closingDisplay": "2026-12-03, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "3 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-02T00:30:00.000Z",
+      "openingDisplay": "2 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-18",
@@ -5516,10 +6024,12 @@
       "category": "Girls",
       "matchDate": "2026-12-06",
       "session": "Afternoon",
-      "closesAt": "2026-12-06T12:30:00.000Z",
-      "closingDisplay": "2026-12-06, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closesAt": "2026-12-06T06:30:00.000Z",
+      "closingDisplay": "6 Dec 2026, 12:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-04T18:30:00.000Z",
+      "openingDisplay": "5 Dec 2026, 12:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-19",
@@ -5535,10 +6045,12 @@
       "category": "Girls",
       "matchDate": "2026-12-06",
       "session": "Afternoon",
-      "closesAt": "2026-12-06T12:30:00.000Z",
-      "closingDisplay": "2026-12-06, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closesAt": "2026-12-06T06:30:00.000Z",
+      "closingDisplay": "6 Dec 2026, 12:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-04T18:30:00.000Z",
+      "openingDisplay": "5 Dec 2026, 12:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-20",
@@ -5554,10 +6066,12 @@
       "category": "Girls",
       "matchDate": "2026-12-06",
       "session": "Afternoon",
-      "closesAt": "2026-12-06T12:30:00.000Z",
-      "closingDisplay": "2026-12-06, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closesAt": "2026-12-06T06:30:00.000Z",
+      "closingDisplay": "6 Dec 2026, 12:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-04T18:30:00.000Z",
+      "openingDisplay": "5 Dec 2026, 12:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-21",
@@ -5574,9 +6088,11 @@
       "matchDate": "2026-12-07",
       "session": "Morning",
       "closesAt": "2026-12-07T00:30:00.000Z",
-      "closingDisplay": "2026-12-07, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "7 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-05T12:30:00.000Z",
+      "openingDisplay": "5 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-22",
@@ -5593,9 +6109,11 @@
       "matchDate": "2026-12-07",
       "session": "Morning",
       "closesAt": "2026-12-07T00:30:00.000Z",
-      "closingDisplay": "2026-12-07, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "7 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-05T12:30:00.000Z",
+      "openingDisplay": "5 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-23",
@@ -5612,9 +6130,11 @@
       "matchDate": "2026-12-07",
       "session": "Morning",
       "closesAt": "2026-12-07T00:30:00.000Z",
-      "closingDisplay": "2026-12-07, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "7 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-05T12:30:00.000Z",
+      "openingDisplay": "5 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-24",
@@ -5631,9 +6151,11 @@
       "matchDate": "2026-12-07",
       "session": "Morning",
       "closesAt": "2026-12-07T00:30:00.000Z",
-      "closingDisplay": "2026-12-07, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "7 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-05T12:30:00.000Z",
+      "openingDisplay": "5 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-25",
@@ -5650,9 +6172,11 @@
       "matchDate": "2026-12-07",
       "session": "Morning",
       "closesAt": "2026-12-07T00:30:00.000Z",
-      "closingDisplay": "2026-12-07, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "7 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-05T12:30:00.000Z",
+      "openingDisplay": "5 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-26",
@@ -5669,9 +6193,11 @@
       "matchDate": "2026-12-07",
       "session": "Morning",
       "closesAt": "2026-12-07T00:30:00.000Z",
-      "closingDisplay": "2026-12-07, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "7 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-05T12:30:00.000Z",
+      "openingDisplay": "5 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-27",
@@ -5688,9 +6214,11 @@
       "matchDate": "2026-12-08",
       "session": "Morning",
       "closesAt": "2026-12-08T00:30:00.000Z",
-      "closingDisplay": "2026-12-08, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "8 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-06T12:30:00.000Z",
+      "openingDisplay": "6 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-28",
@@ -5707,9 +6235,11 @@
       "matchDate": "2026-12-09",
       "session": "Morning",
       "closesAt": "2026-12-09T00:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-07T12:30:00.000Z",
+      "openingDisplay": "7 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-29",
@@ -5726,9 +6256,11 @@
       "matchDate": "2026-12-09",
       "session": "Morning",
       "closesAt": "2026-12-09T00:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-07T12:30:00.000Z",
+      "openingDisplay": "7 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-30",
@@ -5745,9 +6277,11 @@
       "matchDate": "2026-12-08",
       "session": "Morning",
       "closesAt": "2026-12-08T00:30:00.000Z",
-      "closingDisplay": "2026-12-08, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "8 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-06T12:30:00.000Z",
+      "openingDisplay": "6 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-31",
@@ -5764,9 +6298,11 @@
       "matchDate": "2026-12-14",
       "session": "Morning",
       "closesAt": "2026-12-14T00:30:00.000Z",
-      "closingDisplay": "2026-12-14, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "14 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-12T12:30:00.000Z",
+      "openingDisplay": "12 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-32",
@@ -5783,9 +6319,11 @@
       "matchDate": "2026-12-14",
       "session": "Morning",
       "closesAt": "2026-12-14T00:30:00.000Z",
-      "closingDisplay": "2026-12-14, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "14 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-12T12:30:00.000Z",
+      "openingDisplay": "12 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-33",
@@ -5802,9 +6340,11 @@
       "matchDate": "2026-12-08",
       "session": "Evening",
       "closesAt": "2026-12-08T12:30:00.000Z",
-      "closingDisplay": "2026-12-08, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "8 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-07T00:30:00.000Z",
+      "openingDisplay": "7 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-34",
@@ -5821,9 +6361,11 @@
       "matchDate": "2026-12-08",
       "session": "Evening",
       "closesAt": "2026-12-08T12:30:00.000Z",
-      "closingDisplay": "2026-12-08, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "8 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-07T00:30:00.000Z",
+      "openingDisplay": "7 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-35",
@@ -5840,9 +6382,11 @@
       "matchDate": "2026-12-08",
       "session": "Evening",
       "closesAt": "2026-12-08T12:30:00.000Z",
-      "closingDisplay": "2026-12-08, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "8 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-07T00:30:00.000Z",
+      "openingDisplay": "7 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-36",
@@ -5859,9 +6403,11 @@
       "matchDate": "2026-12-08",
       "session": "Evening",
       "closesAt": "2026-12-08T12:30:00.000Z",
-      "closingDisplay": "2026-12-08, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "8 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-07T00:30:00.000Z",
+      "openingDisplay": "7 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-37",
@@ -5878,9 +6424,11 @@
       "matchDate": "2026-12-08",
       "session": "Evening",
       "closesAt": "2026-12-08T12:30:00.000Z",
-      "closingDisplay": "2026-12-08, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "8 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-07T00:30:00.000Z",
+      "openingDisplay": "7 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-38",
@@ -5897,9 +6445,11 @@
       "matchDate": "2026-12-08",
       "session": "Evening",
       "closesAt": "2026-12-08T12:30:00.000Z",
-      "closingDisplay": "2026-12-08, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "8 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-07T00:30:00.000Z",
+      "openingDisplay": "7 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-39",
@@ -5916,9 +6466,11 @@
       "matchDate": "2026-12-09",
       "session": "Evening",
       "closesAt": "2026-12-09T12:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T00:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-40",
@@ -5935,9 +6487,11 @@
       "matchDate": "2026-12-09",
       "session": "Evening",
       "closesAt": "2026-12-09T12:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T00:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-41",
@@ -5954,9 +6508,11 @@
       "matchDate": "2026-12-09",
       "session": "Evening",
       "closesAt": "2026-12-09T12:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T00:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-42",
@@ -5973,9 +6529,11 @@
       "matchDate": "2026-12-09",
       "session": "Evening",
       "closesAt": "2026-12-09T12:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T00:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-43",
@@ -5992,9 +6550,11 @@
       "matchDate": "2026-12-09",
       "session": "Evening",
       "closesAt": "2026-12-09T12:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T00:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-44",
@@ -6011,9 +6571,11 @@
       "matchDate": "2026-12-09",
       "session": "Evening",
       "closesAt": "2026-12-09T12:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T00:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-45",
@@ -6030,9 +6592,11 @@
       "matchDate": "2026-12-09",
       "session": "Evening",
       "closesAt": "2026-12-09T12:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T00:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-46",
@@ -6049,9 +6613,11 @@
       "matchDate": "2026-12-09",
       "session": "Evening",
       "closesAt": "2026-12-09T12:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T00:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-47",
@@ -6068,9 +6634,11 @@
       "matchDate": "2026-12-09",
       "session": "Evening",
       "closesAt": "2026-12-09T12:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T00:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-48",
@@ -6087,9 +6655,11 @@
       "matchDate": "2026-12-09",
       "session": "Evening",
       "closesAt": "2026-12-09T12:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T00:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-49",
@@ -6106,9 +6676,11 @@
       "matchDate": "2026-12-09",
       "session": "Evening",
       "closesAt": "2026-12-09T12:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T00:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-50",
@@ -6125,9 +6697,11 @@
       "matchDate": "2026-12-09",
       "session": "Evening",
       "closesAt": "2026-12-09T12:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T00:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-51",
@@ -6144,9 +6718,11 @@
       "matchDate": "2026-12-08",
       "session": "Morning",
       "closesAt": "2026-12-08T00:30:00.000Z",
-      "closingDisplay": "2026-12-08, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "8 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-06T12:30:00.000Z",
+      "openingDisplay": "6 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-52",
@@ -6163,9 +6739,11 @@
       "matchDate": "2026-12-08",
       "session": "Morning",
       "closesAt": "2026-12-08T00:30:00.000Z",
-      "closingDisplay": "2026-12-08, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "8 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-06T12:30:00.000Z",
+      "openingDisplay": "6 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-53",
@@ -6182,9 +6760,11 @@
       "matchDate": "2026-12-08",
       "session": "Morning",
       "closesAt": "2026-12-08T00:30:00.000Z",
-      "closingDisplay": "2026-12-08, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "8 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-06T12:30:00.000Z",
+      "openingDisplay": "6 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-54",
@@ -6201,9 +6781,11 @@
       "matchDate": "2026-12-09",
       "session": "Morning",
       "closesAt": "2026-12-09T00:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-07T12:30:00.000Z",
+      "openingDisplay": "7 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-55",
@@ -6220,9 +6802,11 @@
       "matchDate": "2026-12-09",
       "session": "Morning",
       "closesAt": "2026-12-09T00:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-07T12:30:00.000Z",
+      "openingDisplay": "7 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-56",
@@ -6239,9 +6823,11 @@
       "matchDate": "2026-12-09",
       "session": "Morning",
       "closesAt": "2026-12-09T00:30:00.000Z",
-      "closingDisplay": "2026-12-09, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "9 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-07T12:30:00.000Z",
+      "openingDisplay": "7 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-57",
@@ -6258,9 +6844,11 @@
       "matchDate": "2026-12-10",
       "session": "Morning",
       "closesAt": "2026-12-10T00:30:00.000Z",
-      "closingDisplay": "2026-12-10, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "10 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T12:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-58",
@@ -6277,9 +6865,11 @@
       "matchDate": "2026-12-11",
       "session": "Morning",
       "closesAt": "2026-12-11T00:30:00.000Z",
-      "closingDisplay": "2026-12-11, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "11 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-09T12:30:00.000Z",
+      "openingDisplay": "9 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-59",
@@ -6296,9 +6886,11 @@
       "matchDate": "2026-12-12",
       "session": "Morning",
       "closesAt": "2026-12-12T00:30:00.000Z",
-      "closingDisplay": "2026-12-12, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "12 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-10T12:30:00.000Z",
+      "openingDisplay": "10 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-60",
@@ -6315,9 +6907,11 @@
       "matchDate": "2026-12-10",
       "session": "Morning",
       "closesAt": "2026-12-10T00:30:00.000Z",
-      "closingDisplay": "2026-12-10, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "10 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-08T12:30:00.000Z",
+      "openingDisplay": "8 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-61",
@@ -6334,9 +6928,11 @@
       "matchDate": "2026-12-11",
       "session": "Morning",
       "closesAt": "2026-12-11T00:30:00.000Z",
-      "closingDisplay": "2026-12-11, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "11 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-09T12:30:00.000Z",
+      "openingDisplay": "9 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-62",
@@ -6353,9 +6949,11 @@
       "matchDate": "2026-12-12",
       "session": "Morning",
       "closesAt": "2026-12-12T00:30:00.000Z",
-      "closingDisplay": "2026-12-12, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "12 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-10T12:30:00.000Z",
+      "openingDisplay": "10 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-63",
@@ -6372,9 +6970,11 @@
       "matchDate": "2026-12-13",
       "session": "Morning",
       "closesAt": "2026-12-13T00:30:00.000Z",
-      "closingDisplay": "2026-12-13, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "13 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-11T12:30:00.000Z",
+      "openingDisplay": "11 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-64",
@@ -6391,9 +6991,11 @@
       "matchDate": "2026-12-13",
       "session": "Morning",
       "closesAt": "2026-12-13T00:30:00.000Z",
-      "closingDisplay": "2026-12-13, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "13 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-11T12:30:00.000Z",
+      "openingDisplay": "11 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-65",
@@ -6410,9 +7012,11 @@
       "matchDate": "2026-12-13",
       "session": "Morning",
       "closesAt": "2026-12-13T00:30:00.000Z",
-      "closingDisplay": "2026-12-13, 06:00 AM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "13 Dec 2026, 6:00 AM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-11T12:30:00.000Z",
+      "openingDisplay": "11 Dec 2026, 6:00 PM IST"
     },
     {
       "id": "poll-match-season-2026-27-66",
@@ -6428,10 +7032,12 @@
       "category": "Girls",
       "matchDate": "2026-12-13",
       "session": "Afternoon",
-      "closesAt": "2026-12-13T12:30:00.000Z",
-      "closingDisplay": "2026-12-13, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closesAt": "2026-12-13T06:30:00.000Z",
+      "closingDisplay": "13 Dec 2026, 12:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-11T18:30:00.000Z",
+      "openingDisplay": "12 Dec 2026, 12:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-67",
@@ -6447,10 +7053,12 @@
       "category": "Girls",
       "matchDate": "2026-12-13",
       "session": "Afternoon",
-      "closesAt": "2026-12-13T12:30:00.000Z",
-      "closingDisplay": "2026-12-13, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closesAt": "2026-12-13T06:30:00.000Z",
+      "closingDisplay": "13 Dec 2026, 12:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-11T18:30:00.000Z",
+      "openingDisplay": "12 Dec 2026, 12:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-68",
@@ -6466,10 +7074,12 @@
       "category": "Girls",
       "matchDate": "2026-12-13",
       "session": "Afternoon",
-      "closesAt": "2026-12-13T12:30:00.000Z",
-      "closingDisplay": "2026-12-13, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closesAt": "2026-12-13T06:30:00.000Z",
+      "closingDisplay": "13 Dec 2026, 12:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-11T18:30:00.000Z",
+      "openingDisplay": "12 Dec 2026, 12:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-69",
@@ -6486,9 +7096,11 @@
       "matchDate": "2026-12-11",
       "session": "Evening",
       "closesAt": "2026-12-11T12:30:00.000Z",
-      "closingDisplay": "2026-12-11, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "11 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-10T00:30:00.000Z",
+      "openingDisplay": "10 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-70",
@@ -6505,9 +7117,11 @@
       "matchDate": "2026-12-15",
       "session": "Evening",
       "closesAt": "2026-12-15T12:30:00.000Z",
-      "closingDisplay": "2026-12-15, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "15 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-14T00:30:00.000Z",
+      "openingDisplay": "14 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-71",
@@ -6524,9 +7138,11 @@
       "matchDate": "2026-12-22",
       "session": "Evening",
       "closesAt": "2026-12-22T12:30:00.000Z",
-      "closingDisplay": "2026-12-22, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "22 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-21T00:30:00.000Z",
+      "openingDisplay": "21 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-72",
@@ -6543,9 +7159,11 @@
       "matchDate": "2026-12-14",
       "session": "Evening",
       "closesAt": "2026-12-14T12:30:00.000Z",
-      "closingDisplay": "2026-12-14, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "14 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-13T00:30:00.000Z",
+      "openingDisplay": "13 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-73",
@@ -6562,9 +7180,11 @@
       "matchDate": "2026-12-14",
       "session": "Evening",
       "closesAt": "2026-12-14T12:30:00.000Z",
-      "closingDisplay": "2026-12-14, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "14 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-13T00:30:00.000Z",
+      "openingDisplay": "13 Dec 2026, 6:00 AM IST"
     },
     {
       "id": "poll-match-season-2026-27-74",
@@ -6581,9 +7201,231 @@
       "matchDate": "2026-12-14",
       "session": "Evening",
       "closesAt": "2026-12-14T12:30:00.000Z",
-      "closingDisplay": "2026-12-14, 06:00 PM IST",
-      "status": "OPEN",
-      "openedAt": "2026-11-30T05:19:14.932Z"
+      "closingDisplay": "14 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T05:19:14.932Z",
+      "opensAt": "2026-12-13T00:30:00.000Z",
+      "openingDisplay": "13 Dec 2026, 6:00 AM IST"
+    },
+    {
+      "id": "poll-match-season-2026-27-77",
+      "matchId": "match-season-2026-27-77",
+      "seasonId": "season-2026-27",
+      "title": "Athletics: 100M Boys",
+      "description": "Predict the winner for Athletics (100M Boys) between IPM06, IPM07, and IPM08 scheduled for 2026-12-23 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Athletics",
+      "category": "Boys",
+      "matchDate": "2026-12-23",
+      "session": "Evening",
+      "opensAt": "2026-12-22T00:30:00.000Z",
+      "openingDisplay": "22 Dec 2026, 6:00 AM IST",
+      "closesAt": "2026-12-23T12:30:00.000Z",
+      "closingDisplay": "23 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-78",
+      "matchId": "match-season-2026-27-78",
+      "seasonId": "season-2026-27",
+      "title": "Athletics: 100M Girls",
+      "description": "Predict the winner for Athletics (100M Girls) between IPM06, IPM07, and IPM08 scheduled for 2026-12-23 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Athletics",
+      "category": "Girls",
+      "matchDate": "2026-12-23",
+      "session": "Evening",
+      "opensAt": "2026-12-22T00:30:00.000Z",
+      "openingDisplay": "22 Dec 2026, 6:00 AM IST",
+      "closesAt": "2026-12-23T12:30:00.000Z",
+      "closingDisplay": "23 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-79",
+      "matchId": "match-season-2026-27-79",
+      "seasonId": "season-2026-27",
+      "title": "Athletics: 200M Boys",
+      "description": "Predict the winner for Athletics (200M Boys) between IPM06, IPM07, and IPM08 scheduled for 2026-12-23 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Athletics",
+      "category": "Boys",
+      "matchDate": "2026-12-23",
+      "session": "Evening",
+      "opensAt": "2026-12-22T00:30:00.000Z",
+      "openingDisplay": "22 Dec 2026, 6:00 AM IST",
+      "closesAt": "2026-12-23T12:30:00.000Z",
+      "closingDisplay": "23 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-80",
+      "matchId": "match-season-2026-27-80",
+      "seasonId": "season-2026-27",
+      "title": "Athletics: 200M Girls",
+      "description": "Predict the winner for Athletics (200M Girls) between IPM06, IPM07, and IPM08 scheduled for 2026-12-23 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Athletics",
+      "category": "Girls",
+      "matchDate": "2026-12-23",
+      "session": "Evening",
+      "opensAt": "2026-12-22T00:30:00.000Z",
+      "openingDisplay": "22 Dec 2026, 6:00 AM IST",
+      "closesAt": "2026-12-23T12:30:00.000Z",
+      "closingDisplay": "23 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-81",
+      "matchId": "match-season-2026-27-81",
+      "seasonId": "season-2026-27",
+      "title": "Athletics: 400M Boys",
+      "description": "Predict the winner for Athletics (400M Boys) between IPM06, IPM07, and IPM08 scheduled for 2026-12-23 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Athletics",
+      "category": "Boys",
+      "matchDate": "2026-12-23",
+      "session": "Evening",
+      "opensAt": "2026-12-22T00:30:00.000Z",
+      "openingDisplay": "22 Dec 2026, 6:00 AM IST",
+      "closesAt": "2026-12-23T12:30:00.000Z",
+      "closingDisplay": "23 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-82",
+      "matchId": "match-season-2026-27-82",
+      "seasonId": "season-2026-27",
+      "title": "Athletics: 400M Girls",
+      "description": "Predict the winner for Athletics (400M Girls) between IPM06, IPM07, and IPM08 scheduled for 2026-12-23 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Athletics",
+      "category": "Girls",
+      "matchDate": "2026-12-23",
+      "session": "Evening",
+      "opensAt": "2026-12-22T00:30:00.000Z",
+      "openingDisplay": "22 Dec 2026, 6:00 AM IST",
+      "closesAt": "2026-12-23T12:30:00.000Z",
+      "closingDisplay": "23 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-83",
+      "matchId": "match-season-2026-27-83",
+      "seasonId": "season-2026-27",
+      "title": "Athletics: 800M Boys",
+      "description": "Predict the winner for Athletics (800M Boys) between IPM06, IPM07, and IPM08 scheduled for 2026-12-23 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Athletics",
+      "category": "Boys",
+      "matchDate": "2026-12-23",
+      "session": "Evening",
+      "opensAt": "2026-12-22T00:30:00.000Z",
+      "openingDisplay": "22 Dec 2026, 6:00 AM IST",
+      "closesAt": "2026-12-23T12:30:00.000Z",
+      "closingDisplay": "23 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-84",
+      "matchId": "match-season-2026-27-84",
+      "seasonId": "season-2026-27",
+      "title": "Athletics: 1500M Boys",
+      "description": "Predict the winner for Athletics (1500M Boys) between IPM06, IPM07, and IPM08 scheduled for 2026-12-23 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Athletics",
+      "category": "Boys",
+      "matchDate": "2026-12-23",
+      "session": "Evening",
+      "opensAt": "2026-12-22T00:30:00.000Z",
+      "openingDisplay": "22 Dec 2026, 6:00 AM IST",
+      "closesAt": "2026-12-23T12:30:00.000Z",
+      "closingDisplay": "23 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-85",
+      "matchId": "match-season-2026-27-85",
+      "seasonId": "season-2026-27",
+      "title": "Athletics: 4*100M Boys",
+      "description": "Predict the winner for Athletics (4*100M Boys) between IPM06, IPM07, and IPM08 scheduled for 2026-12-23 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Athletics",
+      "category": "Boys",
+      "matchDate": "2026-12-23",
+      "session": "Evening",
+      "opensAt": "2026-12-22T00:30:00.000Z",
+      "openingDisplay": "22 Dec 2026, 6:00 AM IST",
+      "closesAt": "2026-12-23T12:30:00.000Z",
+      "closingDisplay": "23 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "poll-match-season-2026-27-86",
+      "matchId": "match-season-2026-27-86",
+      "seasonId": "season-2026-27",
+      "title": "Athletics: 4*100M Girls",
+      "description": "Predict the winner for Athletics (4*100M Girls) between IPM06, IPM07, and IPM08 scheduled for 2026-12-23 (Evening).",
+      "eligibleBatches": [
+        "batch-ipm06",
+        "batch-ipm07",
+        "batch-ipm08"
+      ],
+      "sport": "Athletics",
+      "category": "Girls",
+      "matchDate": "2026-12-23",
+      "session": "Evening",
+      "opensAt": "2026-12-22T00:30:00.000Z",
+      "openingDisplay": "22 Dec 2026, 6:00 AM IST",
+      "closesAt": "2026-12-23T12:30:00.000Z",
+      "closingDisplay": "23 Dec 2026, 6:00 PM IST",
+      "status": "UPCOMING",
+      "openedAt": "2026-11-30T07:03:22.757Z"
     }
   ],
   "poll_votes": [],
@@ -6691,6 +7533,21 @@
         "note": "Authoritative alignment with Google Spreadsheet 1C7RNiyTwUwb5b6kQ7DRJFZDLqivcqthvUDmvGrGt6TE"
       },
       "createdAt": "2026-11-30T05:19:14.932Z"
+    },
+    {
+      "id": "audit-reconcile-1796022202849",
+      "actor": "admin:google_sheet_audit",
+      "action": "GOOGLE_SHEETS_FULL_RECONCILIATION",
+      "entityType": "MATCHES_POLLS_SCORES",
+      "details": {
+        "matchesReconciled": 82,
+        "updatedCount": 11,
+        "athleticsCount": 12,
+        "pollsCount": 82,
+        "notificationsCreated": 72,
+        "note": "Authoritative alignment with Google Spreadsheet 1C7RNiyTwUwb5b6kQ7DRJFZDLqivcqthvUDmvGrGt6TE"
+      },
+      "createdAt": "2026-11-30T07:03:22.757Z"
     }
   ],
   "admin_users": [
@@ -6746,5 +7603,798 @@
       ]
     }
   ],
-  "notifications": []
+  "notifications": [
+    {
+      "id": "notif-1796022202808-lh20",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Basketball (Boys)",
+      "message": "Basketball (Boys) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-01 (Evening). Predictions close: 1 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-2026-1",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-2026-1-2026-12-01-Evening-2026-12-01T12:30:00.000Z-OPEN",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202811-dc6j",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Basketball (Boys)",
+      "message": "Basketball (Boys) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-02 (Evening). Predictions close: 2 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-2026-2",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-2026-2-2026-12-02-Evening-2026-12-02T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202812-kqfw",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Basketball (Boys)",
+      "message": "Basketball (Boys) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-05 (Evening). Predictions close: 5 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-2026-3",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-2026-3-2026-12-05-Evening-2026-12-05T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202813-yy0h",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Basketball (Girls)",
+      "message": "Basketball (Girls) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-01 (Evening). Predictions close: 1 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-2026-4",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-2026-4-2026-12-01-Evening-2026-12-01T12:30:00.000Z-OPEN",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202813-x8z6",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Basketball (Girls)",
+      "message": "Basketball (Girls) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-02 (Evening). Predictions close: 2 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-2026-5",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-2026-5-2026-12-02-Evening-2026-12-02T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202814-1wdm",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Basketball (Girls)",
+      "message": "Basketball (Girls) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-05 (Evening). Predictions close: 5 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-2026-6",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-2026-6-2026-12-05-Evening-2026-12-05T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202815-b2kc",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Futsal (Boys)",
+      "message": "Futsal (Boys) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-02 (Morning). Predictions close: 2 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-9",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-9-2026-12-02-Morning-2026-12-02T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202815-6cs3",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Futsal (Boys)",
+      "message": "Futsal (Boys) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-03 (Morning). Predictions close: 3 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-10",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-10-2026-12-03-Morning-2026-12-03T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202815-edyo",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Futsal (Boys)",
+      "message": "Futsal (Boys) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-04 (Morning). Predictions close: 4 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-11",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-11-2026-12-04-Morning-2026-12-04T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202816-a2gw",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Futsal (Girls)",
+      "message": "Futsal (Girls) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-02 (Morning). Predictions close: 2 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-12",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-12-2026-12-02-Morning-2026-12-02T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202816-s0k1",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Futsal (Girls)",
+      "message": "Futsal (Girls) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-03 (Morning). Predictions close: 3 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-13",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-13-2026-12-03-Morning-2026-12-03T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202818-9f47",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Futsal (Girls)",
+      "message": "Futsal (Girls) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-04 (Morning). Predictions close: 4 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-14",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-14-2026-12-04-Morning-2026-12-04T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202818-lo37",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Dodgeball (Girls)",
+      "message": "Dodgeball (Girls) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-03 (Evening). Predictions close: 3 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-15",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-15-2026-12-03-Evening-2026-12-03T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202819-oxo0",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Dodgeball (Girls)",
+      "message": "Dodgeball (Girls) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-03 (Evening). Predictions close: 3 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-16",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-16-2026-12-03-Evening-2026-12-03T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202819-vg3e",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Dodgeball (Girls)",
+      "message": "Dodgeball (Girls) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-03 (Evening). Predictions close: 3 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-17",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-17-2026-12-03-Evening-2026-12-03T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202820-keok",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Throwball (Girls)",
+      "message": "Throwball (Girls) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-06 (Afternoon). Predictions close: 6 Dec 2026, 12:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-18",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-18-2026-12-06-Afternoon-2026-12-06T06:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202820-diaf",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Throwball (Girls)",
+      "message": "Throwball (Girls) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-06 (Afternoon). Predictions close: 6 Dec 2026, 12:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-19",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-19-2026-12-06-Afternoon-2026-12-06T06:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202822-vevu",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Throwball (Girls)",
+      "message": "Throwball (Girls) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-06 (Afternoon). Predictions close: 6 Dec 2026, 12:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-20",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-20-2026-12-06-Afternoon-2026-12-06T06:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202822-ypb9",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Kho-Kho (Girls)",
+      "message": "Kho-Kho (Girls) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-07 (Morning). Predictions close: 7 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-21",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-21-2026-12-07-Morning-2026-12-07T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202824-3rxa",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Kho-Kho (Girls)",
+      "message": "Kho-Kho (Girls) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-07 (Morning). Predictions close: 7 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-22",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-22-2026-12-07-Morning-2026-12-07T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202825-qxie",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Kho-Kho (Girls)",
+      "message": "Kho-Kho (Girls) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-07 (Morning). Predictions close: 7 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-23",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-23-2026-12-07-Morning-2026-12-07T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202826-kto9",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Kho-Kho (Boys)",
+      "message": "Kho-Kho (Boys) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-07 (Morning). Predictions close: 7 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-24",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-24-2026-12-07-Morning-2026-12-07T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202827-0olu",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Kho-Kho (Boys)",
+      "message": "Kho-Kho (Boys) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-07 (Morning). Predictions close: 7 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-25",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-25-2026-12-07-Morning-2026-12-07T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202827-4zd3",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Kho-Kho (Boys)",
+      "message": "Kho-Kho (Boys) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-07 (Morning). Predictions close: 7 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-26",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-26-2026-12-07-Morning-2026-12-07T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202828-n7aq",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Badminton (Boys)",
+      "message": "Badminton (Boys) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-08 (Morning). Predictions close: 8 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-27",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-27-2026-12-08-Morning-2026-12-08T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202829-2klu",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Badminton (Boys)",
+      "message": "Badminton (Boys) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-09 (Morning). Predictions close: 9 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-28",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-28-2026-12-09-Morning-2026-12-09T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202829-ymr1",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Badminton (Boys)",
+      "message": "Badminton (Boys) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-09 (Morning). Predictions close: 9 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-29",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-29-2026-12-09-Morning-2026-12-09T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202829-4s0r",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Badminton (Girls)",
+      "message": "Badminton (Girls) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-08 (Morning). Predictions close: 8 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-30",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-30-2026-12-08-Morning-2026-12-08T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202830-s8zx",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Badminton (Girls)",
+      "message": "Badminton (Girls) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-14 (Morning). Predictions close: 14 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-31",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-31-2026-12-14-Morning-2026-12-14T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202830-4s5v",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Badminton (Girls)",
+      "message": "Badminton (Girls) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-14 (Morning). Predictions close: 14 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-32",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-32-2026-12-14-Morning-2026-12-14T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202830-jg87",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Tug of War (Boys)",
+      "message": "Tug of War (Boys) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-08 (Evening). Predictions close: 8 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-33",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-33-2026-12-08-Evening-2026-12-08T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202830-4au5",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Tug of War (Boys)",
+      "message": "Tug of War (Boys) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-08 (Evening). Predictions close: 8 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-34",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-34-2026-12-08-Evening-2026-12-08T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202830-c7eg",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Tug of War (Boys)",
+      "message": "Tug of War (Boys) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-08 (Evening). Predictions close: 8 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-35",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-35-2026-12-08-Evening-2026-12-08T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202831-w7v3",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Tug of War (Girls)",
+      "message": "Tug of War (Girls) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-08 (Evening). Predictions close: 8 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-36",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-36-2026-12-08-Evening-2026-12-08T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202831-yxt0",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Tug of War (Girls)",
+      "message": "Tug of War (Girls) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-08 (Evening). Predictions close: 8 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-37",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-37-2026-12-08-Evening-2026-12-08T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202831-p126",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Tug of War (Girls)",
+      "message": "Tug of War (Girls) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-08 (Evening). Predictions close: 8 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-38",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-38-2026-12-08-Evening-2026-12-08T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202831-28b7",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Chess (Boys)",
+      "message": "Chess (Boys) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-09 (Evening). Predictions close: 9 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-39",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-39-2026-12-09-Evening-2026-12-09T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202832-47cg",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Chess (Boys)",
+      "message": "Chess (Boys) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-09 (Evening). Predictions close: 9 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-40",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-40-2026-12-09-Evening-2026-12-09T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202832-gosd",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Chess (Boys)",
+      "message": "Chess (Boys) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-09 (Evening). Predictions close: 9 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-41",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-41-2026-12-09-Evening-2026-12-09T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202832-xova",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Chess (Girls)",
+      "message": "Chess (Girls) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-09 (Evening). Predictions close: 9 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-42",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-42-2026-12-09-Evening-2026-12-09T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202832-b03p",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Chess (Girls)",
+      "message": "Chess (Girls) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-09 (Evening). Predictions close: 9 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-43",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-43-2026-12-09-Evening-2026-12-09T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202832-7rf4",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Chess (Girls)",
+      "message": "Chess (Girls) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-09 (Evening). Predictions close: 9 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-44",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-44-2026-12-09-Evening-2026-12-09T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202833-nzsa",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Carrom (Boys)",
+      "message": "Carrom (Boys) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-09 (Evening). Predictions close: 9 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-45",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-45-2026-12-09-Evening-2026-12-09T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202833-q1vd",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Carrom (Boys)",
+      "message": "Carrom (Boys) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-09 (Evening). Predictions close: 9 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-46",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-46-2026-12-09-Evening-2026-12-09T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202833-dyc7",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Carrom (Boys)",
+      "message": "Carrom (Boys) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-09 (Evening). Predictions close: 9 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-47",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-47-2026-12-09-Evening-2026-12-09T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202833-gvg9",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Carrom (Girls)",
+      "message": "Carrom (Girls) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-09 (Evening). Predictions close: 9 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-48",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-48-2026-12-09-Evening-2026-12-09T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202834-ts19",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Carrom (Girls)",
+      "message": "Carrom (Girls) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-09 (Evening). Predictions close: 9 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-49",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-49-2026-12-09-Evening-2026-12-09T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202834-ndij",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Carrom (Girls)",
+      "message": "Carrom (Girls) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-09 (Evening). Predictions close: 9 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-50",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-50-2026-12-09-Evening-2026-12-09T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202834-4wv5",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Table Tennis (Girls)",
+      "message": "Table Tennis (Girls) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-08 (Morning). Predictions close: 8 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-51",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-51-2026-12-08-Morning-2026-12-08T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202834-80z1",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Table Tennis (Girls)",
+      "message": "Table Tennis (Girls) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-08 (Morning). Predictions close: 8 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-52",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-52-2026-12-08-Morning-2026-12-08T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202834-txbk",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Table Tennis (Girls)",
+      "message": "Table Tennis (Girls) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-08 (Morning). Predictions close: 8 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-53",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-53-2026-12-08-Morning-2026-12-08T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202835-mwto",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Table Tennis (Boys)",
+      "message": "Table Tennis (Boys) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-09 (Morning). Predictions close: 9 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-54",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-54-2026-12-09-Morning-2026-12-09T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202835-hne0",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Table Tennis (Boys)",
+      "message": "Table Tennis (Boys) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-09 (Morning). Predictions close: 9 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-55",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-55-2026-12-09-Morning-2026-12-09T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202835-7zza",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Table Tennis (Boys)",
+      "message": "Table Tennis (Boys) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-09 (Morning). Predictions close: 9 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-56",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-56-2026-12-09-Morning-2026-12-09T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202835-wu2m",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Tennis (Boys)",
+      "message": "Tennis (Boys) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-10 (Morning). Predictions close: 10 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-57",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-57-2026-12-10-Morning-2026-12-10T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202836-ts9k",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Tennis (Boys)",
+      "message": "Tennis (Boys) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-11 (Morning). Predictions close: 11 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-58",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-58-2026-12-11-Morning-2026-12-11T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202836-1cmj",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Tennis (Boys)",
+      "message": "Tennis (Boys) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-12 (Morning). Predictions close: 12 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-59",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-59-2026-12-12-Morning-2026-12-12T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202836-8ssr",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Tennis (Girls)",
+      "message": "Tennis (Girls) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-10 (Morning). Predictions close: 10 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-60",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-60-2026-12-10-Morning-2026-12-10T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202836-6qi9",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Tennis (Girls)",
+      "message": "Tennis (Girls) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-11 (Morning). Predictions close: 11 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-61",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-61-2026-12-11-Morning-2026-12-11T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202837-e2k9",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Tennis (Girls)",
+      "message": "Tennis (Girls) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-12 (Morning). Predictions close: 12 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-62",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-62-2026-12-12-Morning-2026-12-12T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202837-t277",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Cricket (Boys)",
+      "message": "Cricket (Boys) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-13 (Morning). Predictions close: 13 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-63",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-63-2026-12-13-Morning-2026-12-13T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202837-kwka",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Cricket (Boys)",
+      "message": "Cricket (Boys) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-13 (Morning). Predictions close: 13 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-64",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-64-2026-12-13-Morning-2026-12-13T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202837-qevj",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Cricket (Boys)",
+      "message": "Cricket (Boys) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-13 (Morning). Predictions close: 13 Dec 2026, 6:00 AM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-65",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-65-2026-12-13-Morning-2026-12-13T00:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202838-da7r",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Box Cricket (Girls)",
+      "message": "Box Cricket (Girls) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-13 (Afternoon). Predictions close: 13 Dec 2026, 12:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-66",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-66-2026-12-13-Afternoon-2026-12-13T06:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202838-dund",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Box Cricket (Girls)",
+      "message": "Box Cricket (Girls) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-13 (Afternoon). Predictions close: 13 Dec 2026, 12:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-67",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-67-2026-12-13-Afternoon-2026-12-13T06:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202838-6f1c",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Box Cricket (Girls)",
+      "message": "Box Cricket (Girls) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-13 (Afternoon). Predictions close: 13 Dec 2026, 12:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-68",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-68-2026-12-13-Afternoon-2026-12-13T06:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202839-m8d8",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Football (Boys)",
+      "message": "Football (Boys) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-11 (Evening). Predictions close: 11 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-69",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-69-2026-12-11-Evening-2026-12-11T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202839-5jms",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Football (Boys)",
+      "message": "Football (Boys) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-15 (Evening). Predictions close: 15 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-70",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-70-2026-12-15-Evening-2026-12-15T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202840-w339",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Football (Boys)",
+      "message": "Football (Boys) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-22 (Evening). Predictions close: 22 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-71",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-71-2026-12-22-Evening-2026-12-22T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202840-nnw0",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Volleyball (Boys)",
+      "message": "Volleyball (Boys) prediction poll updated. Contenders: IPM07 vs IPM08. Scheduled for 2026-12-14 (Evening). Predictions close: 14 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-72",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-72-2026-12-14-Evening-2026-12-14T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202841-o2j5",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Volleyball (Boys)",
+      "message": "Volleyball (Boys) prediction poll updated. Contenders: IPM06 vs IPM07. Scheduled for 2026-12-14 (Evening). Predictions close: 14 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-73",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-73-2026-12-14-Evening-2026-12-14T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    },
+    {
+      "id": "notif-1796022202841-jtb4",
+      "type": "POLL_UPDATED",
+      "title": "Prediction Poll Update: Volleyball (Boys)",
+      "message": "Volleyball (Boys) prediction poll updated. Contenders: IPM06 vs IPM08. Scheduled for 2026-12-14 (Evening). Predictions close: 14 Dec 2026, 6:00 PM IST.",
+      "link": "/polls",
+      "entityId": "poll-match-season-2026-27-74",
+      "entityType": "poll",
+      "dedupKey": "poll-update-poll-match-season-2026-27-74-2026-12-14-Evening-2026-12-14T12:30:00.000Z-UPCOMING",
+      "createdAt": "2026-11-30T07:03:22.757Z"
+    }
+  ]
 }

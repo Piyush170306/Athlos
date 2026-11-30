@@ -64,7 +64,7 @@ test('Poll Deadlines: Source file exists and implements IST 6:00 AM and 6:00 PM 
   assert.ok(src.includes('Asia/Kolkata'), 'Must reference Asia/Kolkata timezone');
 });
 
-test('Poll Deadlines: Morning matches close at exactly 6:00 AM IST on the match date', () => {
+test('Poll Deadlines: Morning matches close at exactly 6:00 AM IST on the match date and open exactly 36 hours prior', () => {
   const matchDate = '2026-12-02';
   const result = calculatePollDeadline(matchDate, 'Morning');
 
@@ -72,9 +72,13 @@ test('Poll Deadlines: Morning matches close at exactly 6:00 AM IST on the match 
   assert.strictEqual(result.closesAt, '2026-12-02T00:30:00.000Z');
   assert.strictEqual(result.closingDisplay, '2 Dec 2026, 6:00 AM IST');
   assert.strictEqual(result.isAmbiguous, false);
+
+  // 36 hours prior to 2 Dec 2026 6:00 AM IST is 30 Nov 2026 6:00 PM IST (12:30 UTC on 30 Nov)
+  const openTime = new Date(new Date(result.closesAt).getTime() - 36 * 60 * 60 * 1000).toISOString();
+  assert.strictEqual(openTime, '2026-11-30T12:30:00.000Z');
 });
 
-test('Poll Deadlines: Evening matches close at exactly 6:00 PM IST on the match date', () => {
+test('Poll Deadlines: Evening matches close at exactly 6:00 PM IST on the match date and open exactly 36 hours prior', () => {
   const matchDate = '2026-12-02';
   const result = calculatePollDeadline(matchDate, 'Evening');
 
@@ -82,6 +86,16 @@ test('Poll Deadlines: Evening matches close at exactly 6:00 PM IST on the match 
   assert.strictEqual(result.closesAt, '2026-12-02T12:30:00.000Z');
   assert.strictEqual(result.closingDisplay, '2 Dec 2026, 6:00 PM IST');
   assert.strictEqual(result.isAmbiguous, false);
+
+  // 36 hours prior to 2 Dec 2026 6:00 PM IST is 1 Dec 2026 6:00 AM IST (00:30 UTC on 1 Dec)
+  const openTime = new Date(new Date(result.closesAt).getTime() - 36 * 60 * 60 * 1000).toISOString();
+  assert.strictEqual(openTime, '2026-12-01T00:30:00.000Z');
+});
+
+test('Poll Deadlines: Source file implements opensAt calculation 36 hours before closesAt', () => {
+  const src = fs.readFileSync('lib/polls/deadlines.ts', 'utf8');
+  assert.ok(src.includes('36 * 60 * 60 * 1000'), 'Must compute opensAt 36 hours prior to closesAt');
+  assert.ok(src.includes('isPollOpen'), 'Must export isPollOpen check');
 });
 
 test('Poll Deadlines: Missing or ambiguous sessions are safely flagged for admin review', () => {

@@ -163,18 +163,26 @@ export default function AdminMatchesPage() {
                 const bA = batches.find((b) => b.id === m.batchAId);
                 const bB = batches.find((b) => b.id === m.batchBId);
 
+                const isAthletics = sport?.slug === 'athletics' || (sport?.name || '').toLowerCase().includes('athletics');
+
                 return (
                   <tr key={m.id} className="hover:bg-surfaceLight/30 transition">
                     <td className="py-3.5 px-4 font-bold text-white">
                       <div>{sport?.name || 'Sport'}</div>
                       <span className="text-[10px] text-slate-400 font-normal">
-                        {cat?.name || 'Open'}
+                        {isAthletics ? ((m as any).structuredResult?.eventName || m.rawScore || 'Track & Field') : (cat?.name || 'Boys')}
                       </span>
                     </td>
                     <td className="py-3.5 px-4 font-bold">
-                      <span className="text-slate-200">{bA?.code || 'TBD'}</span>
-                      <span className="text-slate-500 mx-1 font-mono text-[11px]">vs</span>
-                      <span className="text-slate-200">{bB?.code || 'TBD'}</span>
+                      {isAthletics ? (
+                        <span className="text-amber-300 font-mono text-[11px]">IPM06 vs IPM07 vs IPM08</span>
+                      ) : (
+                        <>
+                          <span className="text-slate-200">{bA?.code || 'TBD'}</span>
+                          <span className="text-slate-500 mx-1 font-mono text-[11px]">vs</span>
+                          <span className="text-slate-200">{bB?.code || 'TBD'}</span>
+                        </>
+                      )}
                     </td>
                     <td className="py-3.5 px-4 text-slate-400 font-mono text-[11px]">
                       {m.scheduledDate || 'TBD'} • {m.timeSlot || 'Slot TBD'}
