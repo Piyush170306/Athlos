@@ -28,6 +28,24 @@ interface MatchItem {
   winnerBatch?: { code: string; displayName: string } | null;
 }
 
+type DateSortOrder = 'earliest' | 'latest';
+
+function parseMatchTimestamp(scheduledDate?: string): number | null {
+  if (!scheduledDate) return null;
+  const trimmed = scheduledDate.trim();
+  if (!trimmed || trimmed.toLowerCase().includes('tbd')) return null;
+  const ts = Date.parse(trimmed);
+  return Number.isNaN(ts) ? null : ts;
+}
+
+function getSlotOrder(timeSlot?: string): number {
+  const slot = (timeSlot || '').toLowerCase();
+  if (slot.includes('morning')) return 1;
+  if (slot.includes('afternoon')) return 2;
+  if (slot.includes('evening')) return 3;
+  return 4;
+}
+
 export default function MatchesPage() {
   const [matches, setMatches] = useState<MatchItem[]>([]);
   const [sports, setSports] = useState<Array<{ id: string; name: string }>>([]);
@@ -39,6 +57,7 @@ export default function MatchesPage() {
   const [selectedCategory, setSelectedCategory] = useState<string>('ALL');
   const [selectedBatch, setSelectedBatch] = useState<string>('ALL');
   const [selectedStatus, setSelectedStatus] = useState<string>('ALL');
+  const [sortOrder, setSortOrder] = useState<DateSortOrder>('earliest');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [selectedMatchModal, setSelectedMatchModal] = useState<MatchItem | null>(null);
 
@@ -63,7 +82,7 @@ export default function MatchesPage() {
   }, []);
 
   const filteredMatches = useMemo(() => {
-    return matches.filter((m) => {
+    const filtered = matches.filter((m) => {
       if (selectedSport !== 'ALL' && m.sportId !== selectedSport) return false;
       if (selectedCategory !== 'ALL' && m.category?.name !== selectedCategory) return false;
       if (
@@ -91,7 +110,28 @@ export default function MatchesPage() {
       }
       return true;
     });
-  }, [matches, selectedSport, selectedCategory, selectedBatch, selectedStatus, searchQuery]);
+
+    return [...filtered].sort((a, b) => {
+      const tsA = parseMatchTimestamp(a.scheduledDate);
+      const tsB = parseMatchTimestamp(b.scheduledDate);
+
+      if (tsA === null && tsB === null) return 0;
+      if (tsA === null) return 1;
+      if (tsB === null) return -1;
+
+      if (tsA !== tsB) {
+        return sortOrder === 'earliest' ? tsA - tsB : tsB - tsA;
+      }
+
+      const slotA = getSlotOrder(a.timeSlot);
+      const slotB = getSlotOrder(b.timeSlot);
+      if (slotA !== slotB) {
+        return sortOrder === 'earliest' ? slotA - slotB : slotB - slotA;
+      }
+
+      return 0;
+    });
+  }, [matches, selectedSport, selectedCategory, selectedBatch, selectedStatus, searchQuery, sortOrder]);
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
@@ -111,7 +151,7 @@ export default function MatchesPage() {
 
       {/* Filter Bar */}
       <div className="rounded-2xl p-4 sm:p-5 border border-surfaceBorder bg-[#0a0e18] space-y-4">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3">
           {/* Search Input */}
           <div className="relative">
             <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
@@ -173,6 +213,17 @@ export default function MatchesPage() {
             <option value="UPCOMING">Upcoming</option>
             <option value="COMPLETED">Completed</option>
             <option value="CANCELLED">Cancelled</option>
+          </select>
+
+          {/* Sort by Date */}
+          <select
+            aria-label="Sort by Date"
+            value={sortOrder}
+            onChange={(e) => setSortOrder(e.target.value as DateSortOrder)}
+            className="w-full px-3 py-2 bg-[#0e1322] border border-surfaceBorder rounded-lg text-xs text-slate-200 focus:outline-none focus:border-amber-400 font-medium"
+          >
+            <option value="earliest">Sort by Date: Earliest First</option>
+            <option value="latest">Sort by Date: Latest First</option>
           </select>
         </div>
 
